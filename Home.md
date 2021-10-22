@@ -1,1 +1,1 @@
-************Welcome to the ideastatica-public wiki!
+**Welcome to the ideastatica-public wiki!**
