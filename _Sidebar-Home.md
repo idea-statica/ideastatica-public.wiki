@@ -16,11 +16,12 @@
  
 
 ## Simple App (IOM)
-*
+* 
 *
 
 ## Developer Starters
-*
+* [Developer Access - Connection]
+* [Python]
 
 ## Links
 * [Examples]()
