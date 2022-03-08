@@ -28,7 +28,7 @@ Packages that IDEA StatiCa provides to enable interoperability and interaction
 # Further Resources
 * [Developer Tools in IDEA StatiCa Connection](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
 * [Expression Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide:-Expression-Parameters)
-* [Programming with Python]()
+* [Using Python with IDEA Packages](https://github.com/idea-statica/ideastatica-public/wiki/Using-Python-with-IDEA-Packages)
 
 # Collective Links
 * [Examples](https://github.com/idea-statica/ideastatica-public/wiki/Examples) - A collective list of examples available.
