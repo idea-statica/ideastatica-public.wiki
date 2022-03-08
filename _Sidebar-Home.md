@@ -15,7 +15,7 @@
 
 ### Checkbot BimLink
 * [Link App with Checkbot](https://github.com/idea-statica/ideastatica-public/wiki/Linking-an-Application-with-Checkbot)
-* [Checkbot Framework]()
+* [Checkbot Framework](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Checkbot-Project-Framework)
 * [Step-by-step Example]()
  
 
