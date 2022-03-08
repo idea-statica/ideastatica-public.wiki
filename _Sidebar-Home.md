@@ -14,8 +14,9 @@
 * [ConnectionHiddenCheckClient](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient)
 
 ## Checkbot BimLink
-* Linking with 
-* Checkbot Framework
+* [Link App with Checkbot](https://github.com/idea-statica/ideastatica-public/wiki/Linking-an-Application-with-Checkbot)
+* [Checkbot Framework]()
+* [Step-by-step Example]()
  
 
 ## Simple App (IOM)
