@@ -32,5 +32,5 @@ Packages that IDEA StatiCa provides to enable interoperability and interaction
 
 # Collective Links
 * [Examples](https://github.com/idea-statica/ideastatica-public/wiki/Examples) - A collective list of examples available.
-* [Case Studies]() - A collective list of different case studies available.
+* [Case Studies](https://github.com/idea-statica/ideastatica-public/wiki/Case-Studies) - A collective list of different case studies available.
 * [Guides](https://github.com/idea-statica/ideastatica-public/wiki/Guides) - A collective list of useful guides available.
