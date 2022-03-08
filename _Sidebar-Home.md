@@ -31,9 +31,9 @@
 
 ### Developer Starters
 * [Developer Tools Access](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
-* [Python](https://github.com/idea-statica/ideastatica-public/wiki/Using-Python-with-IDEA-Packages)
+* [Using Python](https://github.com/idea-statica/ideastatica-public/wiki/Using-Python-with-IDEA-Packages)
 
 ### Links
-* [Examples]()
-* [Guides]()
-* [Case Studies]()
+* [Examples](https://github.com/idea-statica/ideastatica-public/wiki/Examples)
+* [Guides](https://github.com/idea-statica/ideastatica-public/wiki/Guides)
+* [Case Studies](https://github.com/idea-statica/ideastatica-public/wiki/Case-Studies)
