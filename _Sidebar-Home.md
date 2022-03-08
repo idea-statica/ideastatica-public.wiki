@@ -8,8 +8,18 @@
 * [Geometry]()
 
 ## PlugIn
+* [ConnectionHiddenCheckClient](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient)
+
+## Checkbot BimLink
+* Linking with 
+* Checkbot Framework
+ 
+
+## Simple App (IOM)
 *
 *
+
+## Developer Starters
 *
 
 ## Links
