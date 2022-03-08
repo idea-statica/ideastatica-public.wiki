@@ -20,9 +20,12 @@
     * [Project Set-up](https://github.com/idea-statica/ideastatica-public/wiki/Example-Create-a-BIM-Link-Project-(RSTAB-Link)#create-a-new-visual-studio-project-and-add-the-required-references)
     * [Implement BimApi](https://github.com/idea-statica/ideastatica-public/wiki/Example-Create-a-BIM-Link-Project-(RSTAB-Link)#2-implement-the-bimapi)
 
-### [Simple App (IOM)]()
-* 
-*
+### [Simple App (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM)
+* [Project Set-up]()
+* [Create .ideaCon - Desktop]()
+* [Create .ideaCon - Cloud]()
+* [Launch IDEA Con App]()
+* [Simple Checkbot Workflow]()
 
 ### Developer Starters
 * [Developer Tools Access](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
