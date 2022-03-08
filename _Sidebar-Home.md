@@ -21,11 +21,13 @@
     * [Implement BimApi](https://github.com/idea-statica/ideastatica-public/wiki/Example-Create-a-BIM-Link-Project-(RSTAB-Link)#2-implement-the-bimapi)
 
 ### [Simple App (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM)
-* [Project Set-up]()
-* [Create .ideaCon - Desktop]()
-* [Create .ideaCon - Cloud]()
-* [Launch IDEA Con App]()
-* [Simple Checkbot Workflow]()
+* [Project Set-up](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM#simple-app-creation)
+* [Create .ideaCon - Desktop](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM#idea-statica-connection-file-using-plugin-api)
+* [Create .ideaCon - Cloud](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM#idea-statica-connection-file-using-online-service
+)
+* [Launch IDEA Con App](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM#launching-idea-statica-from-your-app
+)
+* [Simple Checkbot Workflow](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM#allow-simple-checkbot-import-through-modelbim)
 
 ### Developer Starters
 * [Developer Tools Access](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
