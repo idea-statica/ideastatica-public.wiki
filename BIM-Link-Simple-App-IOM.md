@@ -35,7 +35,7 @@ The [Steel Frame Example](https://github.com/idea-statica/ideastatica-public/tre
 #### Notes on the Steel Frame Example
 * In the Steel Frame Example only **one** `ConnectionPoint` is defined within the Open Model output. IDEA StatiCa connection only allows for one connection to be imported through IOM (although the program itself does allow multiple connections). This is worth noting when trying to create multiple IDEA StatiCa connection files using this method. A separate IOM `.xml` file will need to be created with all relevant data. 
 
-The [IOM Wiki page](https://github.com/nathanlukeIDEA/wiki-development/wiki/IDEA-OpenModel-(IOM)) provides some further in-depth documentation on more complex aspects of generating an IOM model. 
+The [IOM Wiki page](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-OpenModel-(IOM)) provides some further in-depth documentation on more complex aspects of generating an IOM model. 
 
 ### 3. Extract the IOM Open Model Results (For FEA Apps)
 
@@ -48,9 +48,9 @@ Again, [Steel Frame Example](https://github.com/idea-statica/ideastatica-public/
 * The Steel Frame Example provides definitions of load groups, load cases, and load combinations. In practice, if the load combined effects for a load combination can be directly provided you can simply provide these results as a load case. 
 
 The IOM Wiki pages below provide some further in-depth documentation on helping to generate IOM Result Files:
-* [IOM Coordinate System](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Coordinate-Systems)
-* [IOM Member Force Result Data](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Member-Force-Result-Data)
-* [IOM Load Groups, Cases, Combinations](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Load-Groups,-Cases-and-Combinations)
+* [IOM Coordinate System](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Coordinate-Systems)
+* [IOM Member Force Result Data](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Member-Force-Result-Data)
+* [IOM Load Groups, Cases, Combinations](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Load-Groups,-Cases-and-Combinations)
 
 ### 4. Create the IDEA StatiCa Connection file
 
@@ -216,6 +216,6 @@ public static void SaveModelBIM(ModelBIM modelBim, string filePath)
 
 # Simple App Case Studies
 
-* [SPACE GASS](https://github.com/nathanlukeIDEA/wiki-development/wiki/Case-Study:-SPACE-GASS-Simple-App) - A simple FEA Connection App for SpaceGass Structural Analysis Software
+* [SPACE GASS](https://github.com/idea-statica/ideastatica-public/wiki/Case-Study:-SPACE-GASS-Simple-App) - A simple FEA Connection App for SpaceGass Structural Analysis Software
 
 

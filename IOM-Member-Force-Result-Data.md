@@ -164,7 +164,7 @@ There are two options when defining a member result to a new `ResultOnMember`:
 
 Below shows the difference between creating result data from the two different methods:
 
-![result data](https://github.com/nathanlukeIDEA/wiki-development/blob/main/Images/resultdata.png)
+![result data](https://github.com/idea-statica/ideastatica-public/blob/main/Images/resultdata.png)
 
 #### Result Data By MemberType = `Element1D`
 * Start and Endpoints can be defined **directly** at the start and endpoints. Therefore, IDEA StatiCa will interpret the end results on either side of the member by the endpoint values of the element.

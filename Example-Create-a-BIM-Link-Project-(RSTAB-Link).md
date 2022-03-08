@@ -12,7 +12,7 @@ The base project will be a Class Library Project targeting the .Net Framework 4.
 
 You can provide a Name for the project, typically in line with the desired Project Namespace. In this instance, we will select _IdeaRstabPlugIn_
 
-![new solution](https://github.com/nathanlukeIDEA/wiki-development/blob/main/Images/BimLink/createsolution.png)
+![new solution](https://github.com/idea-statica/ideastatica-public/blob/main/Images/BimLink/createsolution.png)
 
 ## 2. Install Requires Nuget Packages
 
@@ -42,7 +42,7 @@ The Rstab .dll libraries can be retrieved from the Rstab program files on your c
 
 Below provides the base outline of the Rstab project and different folders/files that make it up. A short description is provided for each.
 
-![plugin anatomy](https://github.com/nathanlukeIDEA/wiki-development/blob/main/Images/BimLink/rstab%20anatomy.png)
+![plugin anatomy](https://github.com/idea-statica/ideastatica-public/blob/main/Images/BimLink/rstab%20anatomy.png)
 
 1. **Project Dependencies** as required above.
 2. **BimApi Folder** which holds BimApi Implementations of Idea Open Model Object interfaces from the BimApi package. **
@@ -90,7 +90,7 @@ The IdeaStatiCa.Plugin package provides an `abstract class ApplicationBIM` that 
 
 The following page explains in further detail how to implement the application BIM.
 
-* [Implement ApplicationBIM and Rstab Application](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Implement-the-ApplicationBIM)
+* [Implement ApplicationBIM and Rstab Application](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Implement-the-ApplicationBIM)
 
 After creating the RstabApplication class, you will notice some additional requirements such as the IDataCache, RstabModel, Import Session, and ResultsProvider. We can remove the IDataCache error by adding the simple [IDataCache.cs](https://github.com/idea-statica/ideastatica-public/blob/main/src/bim-links/rstab/IdeaRstabPlugin/IDataCache.cs) to the project. 
 
@@ -109,7 +109,7 @@ namespace IdeaRstabPlugin
 The `ImportSession` class allows us to get information from the third-party app required for the generation of the IOM or Open model. This typically includes the model itself plus other setting information which may alter the conversion. For instance, with Rstab the Vertical Axis can be set in either the global Y or Z direction. As IOM only uses only Z we need to inform our generation methods how to translate.
 
 The following page explains in further detail how to implement the Import Session:
-* [Rstab Import Session](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Define-Import-Session)
+* [Rstab Import Session](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Define-Import-Session)
 
 ## 5. Set up the PluginFactory
 
@@ -117,7 +117,7 @@ The `PluginFactory` defines the working directory of the project. It is also res
 
 The following page explains in further detail the setting up of the Plugin Factory.
 
-* [Rstab PluginFactory](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Configure-PluginFactory)
+* [Rstab PluginFactory](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Configure-PluginFactory)
 
 ## 6. Define the Checkbot Command
 
@@ -152,10 +152,10 @@ namespace IdeaRstabPlugin.BimApi
 
 The following page gives an explanation of the BimApi and the Rstab Implementation:
 
-* [BimApi Material and Section Property Implementation](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Implement-BimApi-Properties)
-* [BimApi Geometry Implementation](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Implement-BimApi-Geometry)
-* [BimApi FEA Results Implementation](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Implement-BimApi-FEA-Results)
-* [BimApi Model Implementation](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Model-Implementation)
+* [BimApi Material and Section Property Implementation](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Implement-BimApi-Properties)
+* [BimApi Geometry Implementation](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Implement-BimApi-Geometry)
+* [BimApi FEA Results Implementation](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Implement-BimApi-FEA-Results)
+* [BimApi Model Implementation](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Model-Implementation)
 
 The IDEAStatiCa public GitHub provides different examples of how these can be set up.
 
@@ -188,10 +188,10 @@ namespace IdeaRstabPlugin.Factories
 
 The below pages look at the definition of the following factories:
 
-* [Material Factory](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Define-Material-Factory)
-* [Cross-Section Factory](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Define-Cross-Section-Factory)
-* [Element Factory](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Define-Element-Factory)
-* [Results Factory](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Define-Results-Factory)
+* [Material Factory](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Define-Material-Factory)
+* [Cross-Section Factory](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Define-Cross-Section-Factory)
+* [Element Factory](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Define-Element-Factory)
+* [Results Factory](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Define-Results-Factory)
 
 # 5. Set-Up Application Geometry Class
 
@@ -201,21 +201,21 @@ The following pages describe the files and classes created for the management an
 
 * [Defining RstabGeometry Class]()
 
-* [GeometryProvider](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Example-Define-Geometry-Provider) - Helps retrieve geometric information about how members, elements, and nodes connect to one another.
+* [GeometryProvider](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Example-Define-Geometry-Provider) - Helps retrieve geometric information about how members, elements, and nodes connect to one another.
 
 # 6. Set-up Base Application Provider Classes
 Provides allow easy interaction with the base application API and associated model. 
 For an FEA application, typically, three provider classes will be required:
 
-* [ModelDataProvider](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Example-Define-Model-Data-Provider) – Helps to provide all the required model data information from the application as required by different classes.
-* [LoadsProvider](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Example-Define-Loads-Provider) – Helps provide load case and combination information from the application.
-* [ResultsProvider](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Example-Define-Results-Provider) – Helps to retrieve member force results from selected members.
+* [ModelDataProvider](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Example-Define-Model-Data-Provider) – Helps to provide all the required model data information from the application as required by different classes.
+* [LoadsProvider](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Example-Define-Loads-Provider) – Helps provide load case and combination information from the application.
+* [ResultsProvider](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Example-Define-Results-Provider) – Helps to retrieve member force results from selected members.
 
 # 7. Set-Up and Configure the Primary ‘Object Factory’
 
 The `ObjectFactory` class is mainly for creating BimApi objects from RSTAB objects. The file below explains the class in detail and also describes object storage and persistence.
 
-* [Configure the Object Factory](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Example-Define-Object-Factory)
+* [Configure the Object Factory](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Example-Define-Object-Factory)
 
 # 8. Create and Configure the Plug-in Application
 

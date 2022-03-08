@@ -9,6 +9,6 @@ You can view the source code and list of the BimApi Interfaces [here](https://gi
 > It is important to have a good understanding of the IOM Open Model to implement the BimApi interfaces.
 
 ## Examples
-* [Rstab BimApi Implementation](https://github.com/nathanlukeIDEA/wiki-development/wiki/BIM-Link-Example-Implement-BimApi)
+* [Rstab BimApi Implementation](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Example-Implement-BimApi)
 
 ## Further Information

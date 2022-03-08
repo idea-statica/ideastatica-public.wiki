@@ -3,6 +3,6 @@ is the gateway to IDEA StatiCa. It includes classes that allow communication and
 
 ## Modules
 
-* [ConnectionHiddenCheckClient](https://github.com/nathanlukeIDEA/wiki-development/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient)
+* [ConnectionHiddenCheckClient](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient)
 
 ## Further Information

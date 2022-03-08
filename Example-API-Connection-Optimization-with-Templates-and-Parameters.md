@@ -5,7 +5,7 @@ The aim of this example is to provide an insight into how operation parameters c
 
 In this example, we will look at optimizing multiple weld sizes for a Tube - Tube - Tube Connection as shown below.  
 
-![tube tube tube example image](https://github.com/nathanlukeIDEA/wiki-development/blob/main/Images/tube_tube_tube_project.png)
+![tube tube tube example image](https://github.com/idea-statica/ideastatica-public/blob/main/Images/tube_tube_tube_project.png)
 
 ## Background
 IDEA StatiCa allows the ability to control specific operation parameters values through the use of 'user-defined' operation parameters. This enables a simple approach to enable optimization of connection through the manipulation of specific parameters using the IDEAStatiCa Plugin API.  
@@ -23,7 +23,7 @@ In this example, we will set parameters for each of the weld thicknesses for the
 > Currently, parameters must be manually set in a connection project. 
 
 For information on setting an .ideaCon project parameters please see this [guide](asd). 
-The [Operation Parameter Reference Guide](https://github.com/nathanlukeIDEA/wiki-development/wiki/Expression-Parameter-Reference-Guide) can also be used to provide information on more complex parameter referencing and generation. 
+The [Operation Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Expression-Parameter-Reference-Guide) can also be used to provide information on more complex parameter referencing and generation. 
 
 ## 3. Export the Template
 

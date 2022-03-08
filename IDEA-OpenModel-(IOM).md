@@ -14,7 +14,7 @@ These examples show how to create an Idea Open Model for various types of struct
 
 ### Steel Structures
 
-* [Steel Frame Example](https://github.com/nathanlukeIDEA/wiki-development/wiki/Example:-IOM-Create-Steel-Frame) - Step by Step on generating the IOM Model of a Steel Frame, including the definition of one connection point. 
+* [Steel Frame Example](https://github.com/idea-statica/ideastatica-public/wiki/Example:-IOM-Create-Steel-Frame) - Step by Step on generating the IOM Model of a Steel Frame, including the definition of one connection point. 
 
 ### Concrete Structures
 
@@ -24,17 +24,17 @@ These examples show how to create an Idea Open Model for various types of struct
 
 
 ## Documentation 
-* [Units](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Model-Basics) - IOM Unit System Reference
-* [Co-ordinate Systems](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Coordinate-Systems) - IOM Co-ordinate System Reference
-* [Model Settings](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Model-Basics) - Units and Model Settings
-* [Materials](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Materials) - Definition or Primary Materials
-* [Connection Materials and Products](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Connection-Materials-and-Products) - Bolt/Weld Grades and Bolt Assemblies 
-* [Cross-Section Properties](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Cross-Section-Properties) - Documentation on creating IdeaSatiCa Cross-Sections using IOM.
-* [Geometry](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Geometry) - Elements/Members/Points/Nodes
-* [Connection Data](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Connection-Data) - Generating Connection Elements
-* [Load Case and Combinations](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Conversion:-Load-Cases-and-Combinations) - Load Case and Combination Extraction
-* [Member Force Results](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Member-Force-Result-Data) - Member Result Force  Extraction
-* [IOM Serialization](https://github.com/nathanlukeIDEA/wiki-development/wiki/IOM-Serialization) - Reading and Writing the OpenModel, OpenModelResult and OpenModel Container
+* [Units](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Basics) - IOM Unit System Reference
+* [Co-ordinate Systems](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Coordinate-Systems) - IOM Co-ordinate System Reference
+* [Model Settings](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Basics) - Units and Model Settings
+* [Materials](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Materials) - Definition or Primary Materials
+* [Connection Materials and Products](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Connection-Materials-and-Products) - Bolt/Weld Grades and Bolt Assemblies 
+* [Cross-Section Properties](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Cross-Section-Properties) - Documentation on creating IdeaSatiCa Cross-Sections using IOM.
+* [Geometry](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Geometry) - Elements/Members/Points/Nodes
+* [Connection Data](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Connection-Data) - Generating Connection Elements
+* [Load Case and Combinations](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Conversion:-Load-Cases-and-Combinations) - Load Case and Combination Extraction
+* [Member Force Results](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Member-Force-Result-Data) - Member Result Force  Extraction
+* [IOM Serialization](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Serialization) - Reading and Writing the OpenModel, OpenModelResult and OpenModel Container
 
 ## Further Information
 

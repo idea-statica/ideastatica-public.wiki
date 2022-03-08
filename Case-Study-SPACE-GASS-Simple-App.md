@@ -5,7 +5,7 @@ SPACE GASS is a multi-purpose 3D analysis and design program for structural engi
 ## Case Study
 SPACE GASS provides a button in their drop-down UI to 'Export' IDEA StatiCa Connections. Below is a dialog of the options once the drop-down item is selected. 
 
-![space gass dialogue](https://github.com/nathanlukeIDEA/wiki-development/blob/main/Images/spacegassdialog.png)
+![space gass dialogue](https://github.com/idea-statica/ideastatica-public/blob/main/Images/spacegassdialog.png)
 
 **The app allows:**
 * The user to select which nodes to export - A separate IOM is written for each connection.
