@@ -1,7 +1,7 @@
 
 > #### [Home](https://github.com/idea-statica/ideastatica-public/wiki)
 
-## OpenModel (IOM)
+### OpenModel (IOM)
 * [Units]()
 * [Co-ordinate Systems]()
 * [Model Settings]()
@@ -10,16 +10,16 @@
 * [Cross-Sections]()
 * [Geometry]()
 
-## PlugIn (API)
+### PlugIn (API)
 * [ConnectionHiddenCheckClient](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient)
 
-## Checkbot BimLink
+### Checkbot BimLink
 * [Link App with Checkbot](https://github.com/idea-statica/ideastatica-public/wiki/Linking-an-Application-with-Checkbot)
 * [Checkbot Framework]()
 * [Step-by-step Example]()
  
 
-## Simple App (IOM)
+### Simple App (IOM)
 * 
 *
 
