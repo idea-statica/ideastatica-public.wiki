@@ -20,8 +20,8 @@
 *
 
 ## Developer Starters
-* [Developer Access - Connection]
-* [Python]
+* [Developer Access - Connection](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
+* [Python]()
 
 ## Links
 * [Examples]()
