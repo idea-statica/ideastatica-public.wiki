@@ -1,6 +1,6 @@
 
-> ### [Home](https://github.com/idea-statica/ideastatica-public/wiki)
-
+### [Home](https://github.com/idea-statica/ideastatica-public/wiki)
+---
 ### [OpenModel (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-OpenModel-(IOM))
 * [Units]()
 * [Co-ordinate Systems]()
