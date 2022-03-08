@@ -1,4 +1,4 @@
-## IOM
+## OpenModel (IOM)
 * [Units]()
 * [Co-ordinate Systems]()
 * [Model Settings]()
@@ -7,7 +7,7 @@
 * [Cross-Sections]()
 * [Geometry]()
 
-## PlugIn
+## PlugIn (API)
 * [ConnectionHiddenCheckClient](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient)
 
 ## Checkbot BimLink
