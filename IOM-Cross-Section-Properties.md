@@ -80,15 +80,15 @@ Below indicates which `CrossSectionFactory` method should be used to generate se
 
 IDEA Shape Ref | Image |Factory Method  `CrossSectionFactory.` | Notes
 ---------|---------|----------|---------
- Circular | ![circle_shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/circle.png) | `FillCircle(...)` | 
- General Plate | ![general plate](https://github.com/idea-statica/ideastatica-public/blob/main/Images/parametric_general_plate.png) | `FillRectangle(…)` | 
- I | ![I Section](https://github.com/idea-statica/ideastatica-public/blob/main/Images/parametric_I.png) | `FillCssIarc(…)` | For asymmetric I-sections the `FillWeldedAsymI(…)` can be used.
- Channel | ![Channel](https://github.com/idea-statica/ideastatica-public/blob/main/Images/parametric_channel.png) | `FillCssSteelChannel(…)` |
- Angle | ![Angle](https://github.com/idea-statica/ideastatica-public/blob/main/Images/parametric_L.png) | `FillCssSteelAngle(…)` |
- General Tube | ![General Tube](https://github.com/idea-statica/ideastatica-public/blob/main/Images/parametric_pipe.png) | `.FillCHSPar(…)` / `FillSteelTube(…)` |
- T (I Cut) | ![General Tube](https://github.com/idea-statica/ideastatica-public/blob/main/Images/parametric_T.png) | `FillSteelTI(…)` | This requires the Name of an IDEAStatiCa Library I section.
+ Circular | ![circle_shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/circle.png) | `FillCircle(...)` | 
+ General Plate | ![general plate](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/parametric_general_plate.png) | `FillRectangle(…)` | 
+ I | ![I Section](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/parametric_I.png) | `FillCssIarc(…)` | For asymmetric I-sections the `FillWeldedAsymI(…)` can be used.
+ Channel | ![Channel](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/parametric_channel.png) | `FillCssSteelChannel(…)` |
+ Angle | ![Angle](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/parametric_L.png) | `FillCssSteelAngle(…)` |
+ General Tube | ![General Tube](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/parametric_pipe.png) | `.FillCHSPar(…)` / `FillSteelTube(…)` |
+ T (I Cut) | ![General Tube](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/parametric_T.png) | `FillSteelTI(…)` | This requires the Name of an IDEAStatiCa Library I section.
  **Additional** |  |
-  Square Hollow | ![General Tube](https://github.com/idea-statica/ideastatica-public/blob/main/Images/parametric_rhs.png) | `FillCssSteelRectangularHollow(…)`
+  Square Hollow | ![General Tube](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/parametric_rhs.png) | `FillCssSteelRectangularHollow(…)`
 
 
 
@@ -100,22 +100,22 @@ Below indicates which `CrossSectionFactory` method should be used to generate se
 IDEA Shape Ref | Image | Factory Method  `CrossSectionFactory.` | Notes
 ---------|----------|--------- |---------
  2I | ![double I](double_I.png) |  _Not Implemented_ | 
- 2Uo | ![2Uo](https://github.com/idea-statica/ideastatica-public/blob/main/Images/double_channel.png)|  `FillShapeDbLU(…)` | You need to specify section shapes manually for this method.
- 2Uc | ![2Uc](https://github.com/idea-statica/ideastatica-public/blob/main/Images/double_channel_flipped.png) | `FillWelded2Uc(…)` | This method requires the Name of an IDEAStatica Library Channel.
- 2Lt | ![2Lt](https://github.com/idea-statica/ideastatica-public/blob/main/Images/double_L.png) | `FillWelded2Lt(…)` | This method requires the Name of an IDEAStatica Library Angle.
- 2Lu | ![2Lu](https://github.com/idea-statica/ideastatica-public/blob/main/Images/double_L_flipped.png)| `FillWelded2Lu(…)` | This method requires the Name of an IDEAStatica Library Angle
- Iw | ![Iw](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_I.png)| `FillWeldedI(…)` | 
- Iwn | ![Iwn](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_asymetric_I.png)| `FillWeldedAsymI(…)` | This item can be used to define a asymmetric ‘rolled’ I section.
- Tw | ![Tw](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_T.png)| `FillWeldedT(…)` | 
- Box FI | ![Box FI](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_box_1.png) | `FillBox2(…)` | 
- Box Web | ![Box Web](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_box_2.png) | _Not Implemented_ | Define this using the `CrossSectionComponent` class
- Box 2I | ![Box 2I](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_box_2I.png) | _Not Implemented_ | 
- Box 2U | ![Box 2U](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_box_2U.png) | `FillWelded2Uc(…)` | Set 'distance' parameter to zero.
- Box 2L | ![Box 2L](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_box_2L.png) | _Not Implemented_
- Box 4L | ![Box 4L](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_box_4L.png) | _Not Implemented_
- Box Delta |  ![Box Delta](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_box_delta.png) | _Not Implemented_ | Define this using the `CrossSectionComponent` class
- Box Triangle | ![Box Delta](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_box_triangle.png) | _Not Implemented_ | Define this using the `CrossSectionComponent` class
- General Steel | ![Box Delta](https://github.com/idea-statica/ideastatica-public/blob/main/Images/welded_general.png)| Does not use `CrossSectionFactory` | Define this using the `CrossSectionComponent` class. An example is show below.
+ 2Uo | ![2Uo](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/double_channel.png)|  `FillShapeDbLU(…)` | You need to specify section shapes manually for this method.
+ 2Uc | ![2Uc](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/double_channel_flipped.png) | `FillWelded2Uc(…)` | This method requires the Name of an IDEAStatica Library Channel.
+ 2Lt | ![2Lt](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/double_L.png) | `FillWelded2Lt(…)` | This method requires the Name of an IDEAStatica Library Angle.
+ 2Lu | ![2Lu](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/double_L_flipped.png)| `FillWelded2Lu(…)` | This method requires the Name of an IDEAStatica Library Angle
+ Iw | ![Iw](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_I.png)| `FillWeldedI(…)` | 
+ Iwn | ![Iwn](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_asymetric_I.png)| `FillWeldedAsymI(…)` | This item can be used to define a asymmetric ‘rolled’ I section.
+ Tw | ![Tw](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_T.png)| `FillWeldedT(…)` | 
+ Box FI | ![Box FI](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_box_1.png) | `FillBox2(…)` | 
+ Box Web | ![Box Web](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_box_2.png) | _Not Implemented_ | Define this using the `CrossSectionComponent` class
+ Box 2I | ![Box 2I](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_box_2I.png) | _Not Implemented_ | 
+ Box 2U | ![Box 2U](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_box_2U.png) | `FillWelded2Uc(…)` | Set 'distance' parameter to zero.
+ Box 2L | ![Box 2L](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_box_2L.png) | _Not Implemented_
+ Box 4L | ![Box 4L](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_box_4L.png) | _Not Implemented_
+ Box Delta |  ![Box Delta](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_box_delta.png) | _Not Implemented_ | Define this using the `CrossSectionComponent` class
+ Box Triangle | ![Box Delta](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_box_triangle.png) | _Not Implemented_ | Define this using the `CrossSectionComponent` class
+ General Steel | ![Box Delta](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/welded_general.png)| Does not use `CrossSectionFactory` | Define this using the `CrossSectionComponent` class. An example is show below.
 
 
 
@@ -175,20 +175,20 @@ Below indicates which `CrossSectionFactory` method should be used to generate se
 IDEA Shape Ref | Image | Factory Method  `CrossSectionFactory.` | Notes
  ------ | ------| ------ | ------
  CF Omega | ![CF Omega](Images\cf_Omega.png) | `.FillColdFormedOmega(…)`	|
- CF C |![CF C](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_C.png) | `.FillColdFormedC(…)`	|
- CF C+ | ![CF Cplus](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_Cplus.png)| _Not Implemented_	|
- CF L | ![CF L](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_L.png)| `.FillColdFormedL (…)` |	
- CF Lgen | ![CF Lgen](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_Lgen.png)| `.FillColdFormedLgen(…)` |	
+ CF C |![CF C](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_C.png) | `.FillColdFormedC(…)`	|
+ CF C+ | ![CF Cplus](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_Cplus.png)| _Not Implemented_	|
+ CF L | ![CF L](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_L.png)| `.FillColdFormedL (…)` |	
+ CF Lgen | ![CF Lgen](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_Lgen.png)| `.FillColdFormedLgen(…)` |	
  CF Z | ![CF Z](Images\cf_regular_polygon.png) | `.FillColdFormedZ(…)` |
- CF Regular Polygon | ![CF reg poly](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_Z.png) | `.FillColdFormedRegularPolygon(…)` |	
- CF Sigma | ![CF Sigma](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_Sigma.png) | `.FillColdFormedSigma(…)`	|
- CF U | ![CF U](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_U.png) | `.FillColdFormedChannel(…)` |	
- CF ZED | ![CF ZED](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_ZED.png) | `.FillColdFormedZed(…)` |
- CF RHS | ![CF RHS](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_RHS.png) | `.FillColdFormedRHS(…)` |
+ CF Regular Polygon | ![CF reg poly](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_Z.png) | `.FillColdFormedRegularPolygon(…)` |	
+ CF Sigma | ![CF Sigma](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_Sigma.png) | `.FillColdFormedSigma(…)`	|
+ CF U | ![CF U](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_U.png) | `.FillColdFormedChannel(…)` |	
+ CF ZED | ![CF ZED](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_ZED.png) | `.FillColdFormedZed(…)` |
+ CF RHS | ![CF RHS](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_RHS.png) | `.FillColdFormedRHS(…)` |
  General Tube |  ![CF Tube](Images\cf_tube.png)  | `.FillSteelTube(…)` |
- CF 2Co | ![CF 2Co](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_2Co.png) | _Not Implemented_	|
- CF 2C+o | ![CF 2C+o](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_2Coplus.png) | _Not Implemented_	|
- CF General Shape | ![CF General Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/cf_general.png) | `.FillColdFormedGeneral(…)` |	The general cold-formed section is not a parametric section and therefore has its own class, `CrossSectionGeneralColdFormed` to store the polyline which defines its shape. Refer below for an example. 
+ CF 2Co | ![CF 2Co](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_2Co.png) | _Not Implemented_	|
+ CF 2C+o | ![CF 2C+o](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_2Coplus.png) | _Not Implemented_	|
+ CF General Shape | ![CF General Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/cf_general.png) | `.FillColdFormedGeneral(…)` |	The general cold-formed section is not a parametric section and therefore has its own class, `CrossSectionGeneralColdFormed` to store the polyline which defines its shape. Refer below for an example. 
 
 
 The example below show how to generate a General cold-formed section. 
@@ -235,35 +235,35 @@ Below indicates which `CrossSectionFactory` method should be used to generate co
 
 IDEA Shape Ref | Image | Factory Method  `CrossSectionFactory.` | Notes
  ------ | ------| ------ | ------
- Rectangular | ![Rectangular](https://github.com/idea-statica/ideastatica-public/blob/main/Images/Rectangle.png) | `FillRectangle(…)`	|
- Circular |![Circular](https://github.com/idea-statica/ideastatica-public/blob/main/Images/Circle.png) | `FillCircle(…)`	|
- I Shape | ![I Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/IShape.png)| `FillShapeI(…)`	|
- T Shape | ![T Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TShape.png)| `FillShapeT(…)` |	
- T Shape Reverse | ![T Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TrevShape.png)| `.FillShapeTrev(…)` |	
- L Shape | ![L Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/LrShape.png) | `FillShapeL(…)` |
- L Shape Mirror | ![L Shape Mirror](https://github.com/idea-statica/ideastatica-public/blob/main/Images/LlShape.png) | *Not Implemented* |	
- S Shape | ![S Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/SShape.png) | *Not Implemented*	|
- Z Shape | ![Z Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/ZShape.png) | *Not Implemented* |	
- U Shape | ![U Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/UShape.png) | `FillShapeU(…)` |
- U Shape Reverse |  ![U Shape Reverse](https://github.com/idea-statica/ideastatica-public/blob/main/Images/BeamShapeRevU.png)  | *Not Implemented* | Use `FillShapeU(...)` and flip the LCS
- Rectangular Hollow | ![Rect Hollow](https://github.com/idea-statica/ideastatica-public/blob/main/Images/RectShapeHollow.png) | `FillCssRectangleHollow(…)` |
- Circular Hollow | ![Circular Hollow](https://github.com/idea-statica/ideastatica-public/blob/main/Images/OShapeHollow.png) | `FillOHollow(…)` |
+ Rectangular | ![Rectangular](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/Rectangle.png) | `FillRectangle(…)`	|
+ Circular |![Circular](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/Circle.png) | `FillCircle(…)`	|
+ I Shape | ![I Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/IShape.png)| `FillShapeI(…)`	|
+ T Shape | ![T Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TShape.png)| `FillShapeT(…)` |	
+ T Shape Reverse | ![T Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TrevShape.png)| `.FillShapeTrev(…)` |	
+ L Shape | ![L Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/LrShape.png) | `FillShapeL(…)` |
+ L Shape Mirror | ![L Shape Mirror](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/LlShape.png) | *Not Implemented* |	
+ S Shape | ![S Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/SShape.png) | *Not Implemented*	|
+ Z Shape | ![Z Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/ZShape.png) | *Not Implemented* |	
+ U Shape | ![U Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/UShape.png) | `FillShapeU(…)` |
+ U Shape Reverse |  ![U Shape Reverse](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/BeamShapeRevU.png)  | *Not Implemented* | Use `FillShapeU(...)` and flip the LCS
+ Rectangular Hollow | ![Rect Hollow](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/RectShapeHollow.png) | `FillCssRectangleHollow(…)` |
+ Circular Hollow | ![Circular Hollow](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/OShapeHollow.png) | `FillOHollow(…)` |
  Oval Shape | ![Oval Shape](Images\OvalShape.png) | *Not Implemented* |
- I Shape with Haunched Flanges |  ![I Shape Haunched](https://github.com/idea-statica/ideastatica-public/blob/main/Images/IShapeGeneral.png)  | `FillShapeIBase(…)` |
- T Shape with Champfer |  ![T Shape Haunched](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TShapeChamfer1.png)  | *Not Implemented* |
+ I Shape with Haunched Flanges |  ![I Shape Haunched](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/IShapeGeneral.png)  | `FillShapeIBase(…)` |
+ T Shape with Champfer |  ![T Shape Haunched](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TShapeChamfer1.png)  | *Not Implemented* |
  T Shape with Haunched Wall and Chamfer |  ![T Shape Haunched Wall](Images\TShapeChamfer2.png)  | *Not Implemented* |
- Trapezoidal Shape |  ![Trapezoidal Shape](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TrapezoidShape.png)  | `FillShapeTrapezoid1(…)` |
- T Shape with Haunched Flanges |  ![T Shape Haunched](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TShapeHaunchFlange.png)  | *Not Implemented* | Use `FillShapeTrev1(...)` and flip LCS.
- T Shape with Haunched Wall |  ![T Shape Haunched Wall](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TShapeHaunchWall.png)  | `FillShapeTwh(…)` |
- Inverted T Shape with Haunched Flanges |  ![Inverted T Shape Haunched](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TrevShapeHaunchFlange.png)  | `.FillShapeTrev1(…)` |
- Inverted T Shape with Haunched Wall |  ![Inverted T Shape Haunched Wall](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TrevShapeHaunchWall.png)  | *Not Implemented* | Use `FillShapeTwh(…)` and flip LCS.
- Double T Shape |  ![Double T](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TTShape.png)  | `.FillShapeTT(…)` |
- Double T Shape with Chamfers |  ![Double T w Chamfer](https://github.com/idea-statica/ideastatica-public/blob/main/Images/TTShapeGeneral.png)  | *Not Implemented* |
- Hollow Cross Section 1 |  ![Hollow Section 1](https://github.com/idea-statica/ideastatica-public/blob/main/Images/BeamShapeBox.png)  | *Not Implemented* | Use method for General Concrete Section
- Hollow Cross Section 2 |  ![Hollow Section 2](https://github.com/idea-statica/ideastatica-public/blob/main/Images/BeamShapeBox1.png)  | *Not Implemented* | Use method for General Concrete Section
- Asymetrical I Shaped |  ![Asymetrical I Shaped](https://github.com/idea-statica/ideastatica-public/blob/main/Images/ShapeIHaunchChamferAssym.png)  | *Not Implemented* | Use method for General Concrete Section
- Slab on Trapezoidal Sheet |  ![Slab on Sheet](https://github.com/idea-statica/ideastatica-public/blob/main/Images/RectOnTrapezoidSheet.png)  | *Not Implemented* |
- Slab on Trapezoidal Sheet Negative |  ![Slab on Sheet Negative](https://github.com/idea-statica/ideastatica-public/blob/main/Images/RectOnTrapezoidSheetNeg.png)  | `.*Not Implemented* |
+ Trapezoidal Shape |  ![Trapezoidal Shape](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TrapezoidShape.png)  | `FillShapeTrapezoid1(…)` |
+ T Shape with Haunched Flanges |  ![T Shape Haunched](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TShapeHaunchFlange.png)  | *Not Implemented* | Use `FillShapeTrev1(...)` and flip LCS.
+ T Shape with Haunched Wall |  ![T Shape Haunched Wall](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TShapeHaunchWall.png)  | `FillShapeTwh(…)` |
+ Inverted T Shape with Haunched Flanges |  ![Inverted T Shape Haunched](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TrevShapeHaunchFlange.png)  | `.FillShapeTrev1(…)` |
+ Inverted T Shape with Haunched Wall |  ![Inverted T Shape Haunched Wall](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TrevShapeHaunchWall.png)  | *Not Implemented* | Use `FillShapeTwh(…)` and flip LCS.
+ Double T Shape |  ![Double T](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TTShape.png)  | `.FillShapeTT(…)` |
+ Double T Shape with Chamfers |  ![Double T w Chamfer](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/TTShapeGeneral.png)  | *Not Implemented* |
+ Hollow Cross Section 1 |  ![Hollow Section 1](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/BeamShapeBox.png)  | *Not Implemented* | Use method for General Concrete Section
+ Hollow Cross Section 2 |  ![Hollow Section 2](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/BeamShapeBox1.png)  | *Not Implemented* | Use method for General Concrete Section
+ Asymetrical I Shaped |  ![Asymetrical I Shaped](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/ShapeIHaunchChamferAssym.png)  | *Not Implemented* | Use method for General Concrete Section
+ Slab on Trapezoidal Sheet |  ![Slab on Sheet](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/RectOnTrapezoidSheet.png)  | *Not Implemented* |
+ Slab on Trapezoidal Sheet Negative |  ![Slab on Sheet Negative](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/RectOnTrapezoidSheetNeg.png)  | `.*Not Implemented* |
  General Concrete Section |  Does not use `CrossSectionFactory` | Define this using the `CrossSectionComponent` class. An example is shown below.
 
 The example below shows how to generate a General concrete section with an opening.
@@ -362,5 +362,5 @@ A simple explanation of the IOM Co-ordinate system can be found [here](https://g
 
 Option A | Option B | Option C | Option D
 ---------|----------|--------- | ---------
- ![angle base](https://github.com/idea-statica/ideastatica-public/blob/main/Images/angle_base.png)| ![angle_mirrored](https://github.com/idea-statica/ideastatica-public/blob/main/Images/angle_mirrored.png) | ![angle_base_rotated](https://github.com/idea-statica/ideastatica-public/blob/main/Images/angle_base_rotated.png) | ![angle_mirror_rotated](https://github.com/idea-statica/ideastatica-public/blob/main/Images/angle_mirrored_rotated.png)
+ ![angle base](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/angle_base.png)| ![angle_mirrored](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/angle_mirrored.png) | ![angle_base_rotated](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/angle_base_rotated.png) | ![angle_mirror_rotated](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/angle_mirrored_rotated.png)
  Base shape | Base shape _mirrored_ (using mirrored param in `CrossSectionFactory` method) | Base shape with **Local Co-ordinate system of Member reversed when setting** | Base shape _mirrored_ and **Local Co-ordinate system of Member reversed when setting**.

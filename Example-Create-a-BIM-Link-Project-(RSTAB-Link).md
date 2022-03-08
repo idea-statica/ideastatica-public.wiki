@@ -12,7 +12,7 @@ The base project will be a Class Library Project targeting the .Net Framework 4.
 
 You can provide a Name for the project, typically in line with the desired Project Namespace. In this instance, we will select _IdeaRstabPlugIn_
 
-![new solution](https://github.com/idea-statica/ideastatica-public/blob/main/Images/BimLink/createsolution.png)
+![new solution](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/BimLink/createsolution.png)
 
 ## 2. Install Requires Nuget Packages
 
@@ -42,7 +42,7 @@ The Rstab .dll libraries can be retrieved from the Rstab program files on your c
 
 Below provides the base outline of the Rstab project and different folders/files that make it up. A short description is provided for each.
 
-![plugin anatomy](https://github.com/idea-statica/ideastatica-public/blob/main/Images/BimLink/rstab%20anatomy.png)
+![plugin anatomy](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/BimLink/rstab%20anatomy.png)
 
 1. **Project Dependencies** as required above.
 2. **BimApi Folder** which holds BimApi Implementations of Idea Open Model Object interfaces from the BimApi package. **
