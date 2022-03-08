@@ -12,7 +12,7 @@ The following provides information about whether an application is applicable to
 ## Example Projects
 
 Go step by step through an FEA BIM Link project. 
-* [Step-by Step: Create a BIM Link Project (RSTAB-Link)](https://github.com/idea-statica/ideastatica-public/wiki/Example:-Create-a-BIM-Link-Project-(RSTAB-Link)) 
+* [Step-by Step: Create a BIM Link Project (RSTAB-Link)](https://github.com/idea-statica/ideastatica-public/wiki/Example-Create-a-BIM-Link-Project-(RSTAB-Link)) 
 
 IDEA provides open-source example projects to show how different links are created and integrated with the BimApi:
 
