@@ -23,11 +23,11 @@
 * 
 *
 
-## Developer Starters
+### Developer Starters
 * [Developer Tools Access](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
 * [Python]()
 
-## Links
+### Links
 * [Examples]()
 * [Guides]()
 * [Case Studies]()
