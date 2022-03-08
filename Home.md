@@ -17,7 +17,7 @@ The following should appeal to Software Developers and Computational designers w
 Packages that IDEA StatiCa provides to enable interoperability and interaction
 
 ### Fundamental Packages
-* [IDEA Open Model (IOM)](https://github.com/nathanlukeIDEA/wiki-development/wiki/IDEA-OpenModel-(IOM)) - The open-source framework for exchanging data with IDEA StatiCa and any other FE or CAD applications.
+* [IDEA Open Model (IOM)](/IDEA-OpenModel-(IOM)) - The open-source framework for exchanging data with IDEA StatiCa and any other FE or CAD applications.
 * [IDEA StatiCa PlugIn](https://github.com/nathanlukeIDEA/wiki-development/wiki/IDEA-Plugin-%28API%29/_edit) - The gateway to IDEA StatiCa (API). It includes classes that allow communication and controlling IDEA StatiCa applications. It also includes classes that provide IDEA StatiCa services to other applications.
 
 ### Advanced Packages - Specific to BIM Links
