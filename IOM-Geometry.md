@@ -1,4 +1,11 @@
-Explain Elements/Members/Points/Nodes
+Status: 👷‍♂️ Work In Progress. Have a question relating to the topic? Please add an issue.
 
-BIM FEA
+## Points
+To do
+
+## Elements
+To do
+
+## Members
+To do
 
