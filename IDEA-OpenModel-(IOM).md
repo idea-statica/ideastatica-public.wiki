@@ -14,7 +14,7 @@ These examples show how to create an Idea Open Model for various types of struct
 
 ### Steel Structures
 
-* [Steel Frame Example](https://github.com/idea-statica/ideastatica-public/wiki/Example:-IOM-Create-Steel-Frame) - Step by Step on generating the IOM Model of a Steel Frame, including the definition of one connection point. 
+* [Steel Frame Example](https://github.com/idea-statica/ideastatica-public/tree/main/src/Examples/IOM) - Step by Step on generating the IOM Model of a Steel Frame, including the definition of one connection point. 
 
 ### Concrete Structures
 
