@@ -1,11 +1,11 @@
 Status: 👷‍♂️ Work In Progress. Have a question relating to the topic? Please add an issue.
 
 ## Points
-To do
+//To do
 
 ## Elements
-To do
+//To do
 
 ## Members
-To do
+//To do
 
