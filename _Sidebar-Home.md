@@ -1,9 +1,9 @@
 
 ### [Home](https://github.com/idea-statica/ideastatica-public/wiki)
 ### [OpenModel (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-OpenModel-(IOM))
+* [Model Settings](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Settings)
 * [Units](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Basics)
 * [Co-ordinate Systems](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Coordinate-Systems)
-* [Model Settings](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Basics)
 * [Materials](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Materials)
 * [Connection MPRL](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Connection-Materials-and-Products)
 * [Cross-Sections](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Cross-Section-Properties)
