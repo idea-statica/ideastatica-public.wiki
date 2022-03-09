@@ -18,9 +18,9 @@ These examples show how to create an Idea Open Model for various types of struct
 
 ### Concrete Structures
 
-* [Concrete Column](docs/rcs/rcs-column.md)
-* [Reinforced Beam](docs/rcs/rcs-reinforced-beam.md)
-* [Prestressed Beam](docs/rcs/rcs-prestressed-beam.md)
+* [Concrete Column](https://github.com/idea-statica/ideastatica-public/blob/main/docs/rcs/rcs-column.md)
+* [Reinforced Beam](https://github.com/idea-statica/ideastatica-public/blob/main/docs/rcs/rcs-reinforced-beam.md)
+* [Prestressed Beam](https://github.com/idea-statica/ideastatica-public/blob/main/docs/rcs/rcs-prestressed-beam.md)
 
 
 ## Documentation 
