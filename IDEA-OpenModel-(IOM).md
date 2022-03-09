@@ -36,7 +36,7 @@ These examples show how to create an Idea Open Model for various types of struct
 * [Member Force Results](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Member-Force-Result-Data) - Member Result Force  Extraction
 * [IOM Serialization](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Serialization) - Reading and Writing the OpenModel, OpenModelResult and OpenModel Container
 
-Specific package documentation can be found [here](https://idea-statica.github.io/ideastatica-public/docs/latest/api-iom/index.html)
+Further specific package documentation can be found [here](https://idea-statica.github.io/ideastatica-public/docs/latest/api-iom/index.html)
 
 ## Further Information
 
