@@ -32,7 +32,7 @@ These examples show how to create an Idea Open Model for various types of struct
 * [Cross-Section Properties](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Cross-Section-Properties) - Documentation on creating IdeaSatiCa Cross-Sections using IOM.
 * [Geometry](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Geometry) - Elements/Members/Points/Nodes
 * [Connection Data](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Connection-Data) - Generating Connection Elements
-* [Load Case and Combinations](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Conversion:-Load-Cases-and-Combinations) - Load Case and Combination Extraction
+* [Load Case and Combinations](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Load-Groups,-Cases-and-Combinations) - Load Case and Combination Extraction
 * [Member Force Results](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Member-Force-Result-Data) - Member Result Force  Extraction
 * [IOM Serialization](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Serialization) - Reading and Writing the OpenModel, OpenModelResult and OpenModel Container
 
