@@ -217,5 +217,5 @@ public static void SaveModelBIM(ModelBIM modelBim, string filePath)
 # Simple App Case Studies
 
 * [SPACE GASS](https://github.com/idea-statica/ideastatica-public/wiki/Case-Study:-SPACE-GASS-Simple-App) - A simple FEA Connection App for SpaceGass Structural Analysis Software
-* [KarambaIDEA](https://github.com/BouwenmetStaal/KarambaIDEA) - A simple App which generates IDEA StatiCa Connection files from Rhino and Grasshopper.
+* [KarambaIDEA](https://github.com/BouwenmetStaal/KarambaIDEA) - An OpenSource App which generates IDEA StatiCa Connection files from Rhino and Grasshopper.
 
