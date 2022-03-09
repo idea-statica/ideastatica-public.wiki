@@ -25,8 +25,8 @@ These examples show how to create an Idea Open Model for various types of struct
 
 ## Documentation 
 * [Units](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Basics) - IOM Unit System Reference
+* [Model Settings](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Settings) - Model Settings
 * [Co-ordinate Systems](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Coordinate-Systems) - IOM Co-ordinate System Reference
-* [Model Settings](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Basics) - Units and Model Settings
 * [Materials](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Materials) - Definition or Primary Materials
 * [Connection Materials and Products](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Connection-Materials-and-Products) - Bolt/Weld Grades and Bolt Assemblies 
 * [Cross-Section Properties](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Cross-Section-Properties) - Documentation on creating IdeaSatiCa Cross-Sections using IOM.
