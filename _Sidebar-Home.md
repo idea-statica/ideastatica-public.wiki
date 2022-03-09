@@ -9,7 +9,7 @@
 * [Cross-Sections](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Cross-Section-Properties)
 * [Geometry](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Geometry)
 * [Connection Data](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Connection-Data)
-* [Load Groups, Case, Combos](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Conversion:-Load-Cases-and-Combinations)
+* [Load Groups, Case, Combos](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Load-Groups,-Cases-and-Combinations)
 * [Member Force Results](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Member-Force-Result-Data)
 * [Serialization](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Serialization)
 
