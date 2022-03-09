@@ -51,4 +51,5 @@ Conversion files are persistent across the checkbot program and stored locally o
 Each code has a separate file.
 
 # Logging and Debugging
-Briefly explain the logging system and how it works.
+
+//To-do
