@@ -1,7 +1,4 @@
-## Simple App Case Studies
 
 
-## Cloud-Based Case Studies
-
-
-## Checkbot Case Studies
+## List of Case Studies
+* [SPACEGASS Simple App]()
