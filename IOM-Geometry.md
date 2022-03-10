@@ -1,11 +1,18 @@
 Status: 👷‍♂️ Work In Progress. Have a question relating to the topic? Please add an issue.
 
-## Points
+## Points 3D
 //To do
 
-## Elements
+## Segments 3D
 //To do
 
-## Members
+## Polylines 3D
 //To do
+
+## Elements 1D
+//To do
+
+## Members 1D
+//To do
+
 
