@@ -1,5 +1,11 @@
 **Status:** 👷‍♂️ Work In Progress. Have a question relating to the topic? Please add an issue.
 
+## Beams
+This data extends the properties of Design Members in the Structural Model for the purpose of designing a Connection. You can specify:
+* Whether a beam is a Structural Member (loaded) or an Added Member (part of a Connection design, e.g. Cleats used to bolt Structural Members together)
+* That a given Beam is Bearing, meaning that supports will be added in the model of the Connection
+* Whether a beam is negative, meaning that it is only used to generate cuts and cut-outs on the other Beams
+
 ## Plates
 //To do
 
