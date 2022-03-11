@@ -1,3 +1,5 @@
+This page visualizes the process of generating the Geometry of a structure through the IOM.
+
 ## Points 3D
 Points3D are the base constituents of IOM Geometry. They are used to define Segments3D, and also Connection Points later on, which may or may not coincide with Segment3D start and endpoints. Point3D is defined by an Id, a Name, and coordinates in 3D space:
 
@@ -24,6 +26,6 @@ After the necessary geometry has been defined, you can generate a ConnectionPoin
 ![Connection Point](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/geom_connection.png)
 
 ## Structural Model and Connection Model
-You can see the resulting Structural Model that is generated based on the IOM in the background (or displayed in the Checkbot app), as well as the Connection Model in the Connection app side by side:
+You can see the resulting Structural Model that is generated based on the IOM in the background (or displayed in the Checkbot app), as well as the Connection Model in the Connection app side by side. Please note the Points, Members, their Cross-sections and Local Coordinate Systems.
 
 ![Elements 1D](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/geom_result.png)
