@@ -13,7 +13,7 @@ There are a number of tools that can create stub files for a .Net assembly: A go
 1. Clone the repository of [pythonstubs](https://github.com/mcneel/pythonstubs) to your computer. If you are a Github beginner, we recommend downloading Github desktop.
 2. Open the pythonstubs Repository folder and open the **PyStublerNet.sln** solution which is located in the 'builder' folder.   
 3. When open, go the the PyStubbler projects properties. Replace the command line arguments with the location of the Idea .dlls you want to create stubs for. 
-![properties] 
+![properties](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/pythonstubs_setlinks.png) 
 4. Build the project
 5. Run the project.
 
