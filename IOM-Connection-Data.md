@@ -6,21 +6,27 @@ This data extends the properties of Design Members in the Structural Model for t
 * That a given Beam is Bearing, meaning that supports will be added in the model of the Connection
 * Whether a beam is negative, meaning that it is only used to generate cuts and cut-outs on the other Beams
 
-## Plates
-//To do
+## Added Members
+WiP
 
-## Welds
-//To do
+## Negative Volumes
+WiP
+
+## Plates
+WiP
 
 ## Cuts
-//To do
+WiP
+
+## Welds
+WiP
 
 ## Bolt Grids
-//To do
+WiP
 
 ## Anchors
-//To do
+WiP
 
 ## Concrete Blocks
-//To do
+WiP
 
