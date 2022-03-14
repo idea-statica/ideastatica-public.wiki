@@ -21,7 +21,7 @@ There are a number of tools that can create stub files for a .Net assembly: A go
 5. The following folders will be generated in the project bin folder. 
 ![stubs folders](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/folders.png) 
 6. Copy and paste these folders into the folder you are setting as the system path directory for the Reference Assemblies. In the case of Python, this is likely the IDEA StatiCa Programs Files directory. 
-7. Restart Visual Studio Code and to see the auto-completion take effect. 
+7. Restart Visual Studio Code to ensure the auto-completion takes effect. 
 ![VSC auto-complete](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/VSCautocomplete.png) 
 
 
