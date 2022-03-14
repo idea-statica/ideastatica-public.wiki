@@ -14,7 +14,7 @@ Typical prerequisites for using Python on a desktop environment:
 
 [Visual Studio Code](https://code.visualstudio.com/) is a free lightweight code editor that is popular for python developments and provides a range of extensions and tools for developing in Python. 
 
-[Auto-completion in Visual Studio Code]() - Provides a guide on how to create python stub files for IDEA StatiCa modules to enable auto-completeion.
+[Auto-completion in Visual Studio Code](https://github.com/idea-statica/ideastatica-public/wiki/Guide-Creating-Python-Stubs-for-VSC) - Provides a guide on how to create python stub files for IDEA StatiCa modules to enable auto-completion.
 
 ### Jupyter Lab
 [Jupyter Lab](https://jupyter.org/) is a tool used by many data scientists and engineers to create documents that can run code in modulated steps. Combined with [Pandas](https://pandas.pydata.org/) data frames and other powerful python visualization modules such as [matplotlib](https://matplotlib.org/) this can be an extremely powerful tool. 
