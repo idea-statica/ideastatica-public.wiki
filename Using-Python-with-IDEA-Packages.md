@@ -10,12 +10,15 @@ Typical prerequisites for using Python on a desktop environment:
 * Install [Python.NET](http://pythonnet.github.io/) as it is described on [here](https://github.com/pythonnet/pythonnet/wiki/Installation)
 
 ## Code Editors
+### Visual Studio Code
 
 [Visual Studio Code](https://code.visualstudio.com/) is a free lightweight code editor that is popular for python developments and provides a range of extensions and tools for developing in Python. 
 
+### Jupyter Lab
 [Jupyter Lab](https://jupyter.org/) is a tool used by many data scientists and engineers to create documents that can run code in modulated steps. Combined with [Pandas](https://pandas.pydata.org/) data frames and other powerful python visualization modules such as [matplotlib](https://matplotlib.org/) this can be an extremely powerful tool. 
 
-[Notepad++](https://notepad-plus-plus.org/downloads/) Can also be used to write simple Python code + has many other benefits for text manipulation.
+### Notepad++
+[Notepad++](https://notepad-plus-plus.org/downloads/) Can also be used to write simple Python code in addition to its many other benefits for text manipulation.
 
 ## Referencing the IDEA Libraries
 
@@ -29,7 +32,7 @@ import json
 import math
 import os
 ```
-Referencing the IdeaStatiCa Plugin from the Installation Directory:
+.Net libraries can be referenced using the common language runtime (CLR). Referencing the IdeaStatiCa Plugin from the Installation Directory:
 
 ```python
 idea_path = "C:\Program Files\IDEA StatiCa\StatiCa 21.1"
@@ -42,19 +45,8 @@ from IdeaStatiCa.Plugin import ConnHiddenClientFactory
 from IdeaRS.OpenModel import OpenModel
 ```
 
-### Standard References
-
-Libraries can be references using the common language runtime (CLR).
-
-### Implementing Auto Complete of Modules in Python
-
-//To Do
-
 ## Examples
 * 
-
-## Case Studies
-* [Using IDEA StatiCa plug-in with Jupyter Lab]() - To do
 
 ## Further Resources
 * Steven Verner has created a Python project to simplify the use of the IDEA StatiCa Plugin API for optimization of Steel connections. Link to the [GitHub repository](https://github.com/stevenverwer/ideastaticapy) and instructions on installing.
