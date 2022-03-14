@@ -25,7 +25,7 @@ There are a number of tools that can create stub files for a .Net assembly: A go
 ![VSC auto-complete](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/VSCautocomplete.png) 
 
 
-
+> Note: For each update of the API or program the stubs should be updated to avoid conflicts or not provide auto-complete for new updates!
  
 
 
