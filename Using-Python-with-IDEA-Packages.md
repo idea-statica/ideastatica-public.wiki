@@ -14,6 +14,8 @@ Typical prerequisites for using Python on a desktop environment:
 
 [Visual Studio Code](https://code.visualstudio.com/) is a free lightweight code editor that is popular for python developments and provides a range of extensions and tools for developing in Python. 
 
+[Auto-completion in Visual Studio Code]() - Provides a guide on how to create python stub files for IDEA StatiCa modules to enable auto-completeion.
+
 ### Jupyter Lab
 [Jupyter Lab](https://jupyter.org/) is a tool used by many data scientists and engineers to create documents that can run code in modulated steps. Combined with [Pandas](https://pandas.pydata.org/) data frames and other powerful python visualization modules such as [matplotlib](https://matplotlib.org/) this can be an extremely powerful tool. 
 
@@ -32,14 +34,21 @@ import json
 import math
 import os
 ```
-.Net libraries can be referenced using the common language runtime (CLR). Referencing the IdeaStatiCa Plugin from the Installation Directory:
+
+Add the path location of the DLLs to the system path. Typically this may be from the IdeaStatiCa installation directory:
 
 ```python
 idea_path = "C:\Program Files\IDEA StatiCa\StatiCa 21.1"
 sys.path.append(idea_path);
+```
+
+.Net libraries can then be referenced using the common language runtime (CLR). 
+
+```python
 clr.AddReference('IdeaStatiCa.Plugin')
 clr.AddReference('IdeaRS.OpenModel')
 ```
+Import required libraries or classes from the modules.
 ```python
 from IdeaStatiCa.Plugin import ConnHiddenClientFactory
 from IdeaRS.OpenModel import OpenModel
