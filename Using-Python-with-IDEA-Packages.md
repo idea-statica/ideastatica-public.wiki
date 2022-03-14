@@ -1,4 +1,4 @@
-Python is a simple and powerful programing language that is growing in popularity in the AEC industry.
+Python is a simple and powerful programing language that continues to grow in popularity in the AEC industry.
 
 All IDEA StatiCa packages are developed on the .NET platform. Using [Python.NET](http://pythonnet.github.io/) the libraries can be accessed and used by Python programmers.
 
@@ -9,7 +9,13 @@ Typical prerequisites for using Python on a desktop environment:
 * Install [Python v37](https://www.python.org/downloads/)
 * Install [Python.NET](http://pythonnet.github.io/) as it is described on [here](https://github.com/pythonnet/pythonnet/wiki/Installation)
 
-Visual Studio Code is a free lightweight code editor that is popular for python developments. Download and Install from [here](https://code.visualstudio.com/). 
+## Code Editors
+
+[Visual Studio Code](https://code.visualstudio.com/) is a free lightweight code editor that is popular for python developments and provides a range of extensions and tools for developing in Python. 
+
+[Jupyter Lab](https://jupyter.org/) is a tool used by many data scientists and engineers to create documents that can run code in modulated steps. Combined with [Pandas](https://pandas.pydata.org/) data frames and other powerful python visualization modules such as [matplotlib](https://matplotlib.org/) this can be an extremely powerful tool. 
+
+[Notepad++](https://notepad-plus-plus.org/downloads/) Can also be used to write simple Python code + has many other benefits for text manipulation.
 
 ## Referencing the IDEA Libraries
 
@@ -31,12 +37,10 @@ sys.path.append(idea_path);
 clr.AddReference('IdeaStatiCa.Plugin')
 clr.AddReference('IdeaRS.OpenModel')
 ```
-
+```python
 from IdeaStatiCa.Plugin import ConnHiddenClientFactory
-from IdeaRS.OpenModel import OpenModel as model
-
-
-
+from IdeaRS.OpenModel import OpenModel
+```
 
 ### Standard References
 
@@ -45,15 +49,6 @@ Libraries can be references using the common language runtime (CLR).
 ### Implementing Auto Complete of Modules in Python
 
 //To Do
-
-
-## Creating IOM with Python
-
-//Todo
-
-## IdeaStatiCa.PlugIn with Python
-
-//Todo
 
 ## Examples
 * 
