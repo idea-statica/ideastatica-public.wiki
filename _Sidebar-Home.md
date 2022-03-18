@@ -22,6 +22,7 @@
 * [Step-by-step Example](https://github.com/idea-statica/ideastatica-public/wiki/Example-Create-a-BIM-Link-Project-(RSTAB-Link))
     * [Project Set-up](https://github.com/idea-statica/ideastatica-public/wiki/Example-Create-a-BIM-Link-Project-(RSTAB-Link)#create-a-new-visual-studio-project-and-add-the-required-references)
     * [Implement BimApi](https://github.com/idea-statica/ideastatica-public/wiki/Example-Create-a-BIM-Link-Project-(RSTAB-Link)#2-implement-the-bimapi)
+* [Diagnostics](https://github.com/idea-statica/ideastatica-public/wiki/Guide-Diagnostics-in-Checkbot)
 
 ### [Simple App (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM)
 * [Project Set-up](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM#simple-app-creation)
