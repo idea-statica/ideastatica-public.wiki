@@ -13,7 +13,10 @@ WiP
 WiP
 
 ## Plates
-WiP
+
+Currently, plates are defined within IOM by a region attribute. This property is a string that relates to a .svg path. An SVG path provides a vector graphics description of a shape. The SVG output for IOM currently supports lines and arcs. The [svgPathEditor](https://yqnn.github.io/svg-path-editor/) tool can be very helpful in testing SVG path output.
+
+
 
 ## Cuts
 WiP
