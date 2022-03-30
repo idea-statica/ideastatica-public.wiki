@@ -16,6 +16,10 @@ A simple app is defined by creating a 'one-time' IOM export or conversion from a
 * Conversion of project materials and properties needs to be defined within the app and is not persistent. 
 * No framework for syncing and updating once a connection has been created. If the model is updated the connection will need to be regenerated.
 
+# Anatomy of a Simple App
+
+![simple app diagram]()
+
 # Simple App Creation
 
 ## IDEA StatiCa Connection File from Third-party App. 
