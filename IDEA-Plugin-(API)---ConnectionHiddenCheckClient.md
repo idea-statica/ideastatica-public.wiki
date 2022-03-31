@@ -6,6 +6,8 @@ The below provides examples of using the IDEA StatiCa API in practice.
 
 ## Documentation
 
+* [Update Connection Loading]() 
+
 
 ## Examples
 
