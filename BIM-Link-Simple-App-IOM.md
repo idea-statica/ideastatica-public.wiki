@@ -200,7 +200,7 @@ the ModelBIM can then be serialized to an `.XML` file which can be imported into
 public static void SaveModelBIM(ModelBIM modelBim, string filePath)
 {
 
-    XmlSerializer xs = new XmlSerializer(typeof(ModelBiM));
+    XmlSerializer xs = new XmlSerializer(typeof(ModelBIM));
     
     using(Stream fs = new FileStream(xmlFileName, FileMode.Create))
     {
