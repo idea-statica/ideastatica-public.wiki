@@ -204,7 +204,7 @@ public static void SaveModelBIM(ModelBIM modelBim, string filePath)
     
     using(Stream fs = new FileStream(xmlFileName, FileMode.Create))
     {
-        using(XmlTextWriter writer = new XmlTextWriter(fs, Encoding.Unicode)
+        using(XmlTextWriter writer = new XmlTextWriter(fs, Encoding.Unicode))
         {
             writer.Formatting = Formatting.Indented;
             
