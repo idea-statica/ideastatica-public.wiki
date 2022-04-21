@@ -8,7 +8,7 @@ This data extends the properties of Design Members in the Structural Model for t
 
 ## Added Members
 
-Added Members are additional structural elements that relate to a particular connection. Some examples are stiffening members or angle cleats.
+Added Members are additional structural items that relate to a particular connection. Some examples are stiffening members or angle cleats.
 
 
 Although typically relating to a single connection, added Members are references to Member1D's in the Open Model. Therefore, they need to be defined and added to the OpenModel in a similar way to a Member1D (I.e by defining start/endpoints, LCS, and cross-section).
