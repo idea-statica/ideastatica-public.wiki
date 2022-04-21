@@ -10,12 +10,13 @@ This data extends the properties of Design Members in the Structural Model for t
 
 Added Members are additional structural items that relate to a particular connection. Some examples are stiffening members or angle cleats.
 
+![]
 
 Although typically relating to a single connection, added Members are references to Member1D's in the Open Model. Therefore, they need to be defined and added to the OpenModel in a similar way to a Member1D (I.e by defining start/endpoints, LCS, and cross-section).
 
 Once defined in the OpenModel, Added Members can be added to the ConnectionData as [Beam Data](https://github.com/idea-statica/ideastatica-public/blob/main/src/IdeaRS.OpenModel/Connection/ConnectionData.cs) with the `IsAddedMember` property set to `true`:
 
-Please note that the members should also be added to the ConnectionPoint attached member data as well.
+Please note that the members should also be added to the ConnectionPoint `ConnectedMembers` list as well.
 
 ```csharp
 public static void Example_AddAddedMember(OpenModel openModel, int openModelMemberId, ConnectionData connectionData)
