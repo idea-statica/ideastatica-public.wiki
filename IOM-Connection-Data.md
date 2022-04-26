@@ -32,8 +32,8 @@ public static void Example_AddAddedMember(OpenModel openModel, int openModelMemb
     //Reference previously created Member1D in the openModel
     addedMemberData.AddedMember = new ReferenceElement(openModel.Member1D.FirstOrDefault(x => x.Id == openModelMemberId));
 
-    addedMemberData.Id = 1;
-    addedMemberData.OriginalModelId = "9479365E-50D3-4B0B-949B-25EE1C0DBA6Cf";
+    //Set Beam Data Id
+    addedMemberData.Id = openModelMemberId;
 
     connectionData.Beams.Add(addedMemberData);
 }
