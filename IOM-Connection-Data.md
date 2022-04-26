@@ -21,7 +21,7 @@ The example below shows how the set the BeamData of an added member.
 ```csharp
 public static void Example_AddAddedMember(OpenModel openModel, int openModelMemberId)
 {
-    //Get first Connection that has been defined in the OpenModel
+    //Reference Data Connection that has been defined in the OpenModel
     ConnectionData connectionData = openModel.Connections[0];
 
     BeamData addedMemberData = new BeamData();
