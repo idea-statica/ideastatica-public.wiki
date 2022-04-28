@@ -33,7 +33,7 @@ public static void Example_AddAddedMember(OpenModel openModel, int openModelMemb
     addedMemberData.AddedMember = new ReferenceElement(openModel.Member1D.FirstOrDefault(x => x.Id == openModelMemberId));
 
     //Set Beam Data Id
-    addedMemberData.Id = openModelMemberId;
+    addedMemberData.Id = connectionData.Beams.Count +  1;
 
     connectionData.Beams.Add(addedMemberData);
 }
