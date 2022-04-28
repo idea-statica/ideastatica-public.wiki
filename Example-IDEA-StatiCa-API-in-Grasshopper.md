@@ -7,6 +7,11 @@ As most of the output that is provided by the API can be serialized or represent
 
 ## GhPython
 
+Copy and paste the following code into a GhPython component. Note: The trigger component is used to stop the component from running consistently as calculation may take some time.
+
+Before running the script:
+* Change the `ideaCon_filename` to a prepared .ideaCon file which has some bolts in it. Make sure the Connection file is located in the same folder as the Grasshopper script and the grasshopper script is saved. The GH script is used to find the file automatically.
+
 ```python
 
 """Provides a scripting component.
