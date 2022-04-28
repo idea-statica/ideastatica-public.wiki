@@ -6,7 +6,9 @@ As most of the output that is provided by the API can be serialized or represent
 
 ## GhPython
 
-GhPython is a powerful scripting component that allows a user to run python code within Grasshopper. Most of the Python examples provided should work when used inside GhPython. The example code below provides an example of how an IDEA Connection file can be run and the bolt forces extracted using GhPython. jSwan is then used to filter specific results from the JSON output.
+GhPython is a powerful scripting component that allows a user to run python code within Grasshopper. Most of the Python examples provided should work when used inside GhPython. 
+
+The example code below provides an example of how an IDEA Connection file can be run and the bolt forces extracted using GhPython. jSwan is then used to filter specific results from the JSON output.
 
 ![bolt forces](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/gh_scripting_python_complete.png)
 
