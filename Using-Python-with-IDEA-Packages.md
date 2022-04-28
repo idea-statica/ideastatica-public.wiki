@@ -22,6 +22,12 @@ Typical prerequisites for using Python on a desktop environment:
 ### Notepad++
 [Notepad++](https://notepad-plus-plus.org/downloads/) Can also be used to write simple Python code in addition to its many other benefits for text manipulation.
 
+### GhPython
+Python code can be run directly in the visual programming tool Grasshopper using the GhPython component. 
+* [Guide to Getting started with GhPython](https://github.com/idea-statica/ideastatica-public/wiki/Guide-Using-API-in-Grasshopper)
+
+
+
 ## Referencing the IDEA Libraries
 
 Typically required references when working with the IDEA Packages in Python: 
