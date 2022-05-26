@@ -127,7 +127,7 @@ Creating a general steel cross-section, i.e one that is made up of a number of c
 
 The example below creates a custom T-shape arrangement as shown below.
 
-![Custom-T](Images\steel_general_component.png)
+![Custom-T](https://github.com/idea-statica/ideastatica-public/blob/main/docs/Images/wiki/steel_general_component.png)
 
 ```C#
 public static void Example_CreateComponentCrossSection(OpenModel openModel)
