@@ -68,4 +68,4 @@ from IdeaRS.OpenModel import OpenModel
 
 ## Further Resources
 * Steven Verner has created a Python project to simplify the use of the IDEA StatiCa Plugin API for optimization of Steel connections. Link to the [GitHub repository](https://github.com/stevenverwer/ideastaticapy) and instructions on installing.
-* [Victor](https://www.viktor.ai/) provides a web-based application that allows integration with IDEA StatiCa online apps through a python based environment.
+* [VIKTOR](https://www.viktor.ai/) provides a web-based application that allows integration with IDEA StatiCa online apps through a python based environment.
