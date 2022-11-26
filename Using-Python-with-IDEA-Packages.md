@@ -6,7 +6,7 @@ All IDEA StatiCa packages are developed on the .NET platform. Using [Python.NET]
 
 One of the simplest ways to install Python is using Anaconda. Anaconda automatically installs Python and most of the packages that are used in python programming. It also automatically manages package versions for you! To install Anaconda please follow the instructions here:
 
-* Installing Python and JupyterLab using Anaconda
+* [Installing Python and JupyterLab using Anaconda](https://github.com/idea-statica/ideastatica-public/wiki/Python-and-JupyterLab-using-Anaconda)
 
 For those using other Python installs, typical prerequisites for using Python on a desktop environment: 
 * Install [Python v37](https://www.python.org/downloads/)
