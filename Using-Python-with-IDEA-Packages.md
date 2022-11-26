@@ -4,10 +4,13 @@ All IDEA StatiCa packages are developed on the .NET platform. Using [Python.NET]
 
 # Installing Python (Desktop Environment)
 
-Typical prerequisites for using Python on a desktop environment: 
+One of the simplest ways to install Python is using Anaconda. Anaconda automatically installs Python and most of the packages that are used in python programming. It also automatically manages package versions for you! To install Anaconda please follow the instructions here:
 
+* Installing Python and JupyterLab using Anaconda
+
+For those using other Python installs, typical prerequisites for using Python on a desktop environment: 
 * Install [Python v37](https://www.python.org/downloads/)
-* Install [Python.NET](http://pythonnet.github.io/) as it is described on [here](https://github.com/pythonnet/pythonnet/wiki/Installation)
+* Install [Python.NET](http://pythonnet.github.io/) as it is described on [here](https://github.com/pythonnet/pythonnet/wiki/Installation). Latest versions are strongly recommened (Greater than python .NET 3.0).
 
 ## Code Editors
 ### Visual Studio Code
