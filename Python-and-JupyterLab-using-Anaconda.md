@@ -1,4 +1,4 @@
-The below provides instructions on how to install Python using Anaconda.
+The below provides instructions on how to install Python and JupyterLab/Notebook using Anaconda.
 
 ## Step 1: Install Anaconda 
 
@@ -14,6 +14,7 @@ As the IDEA IOM and API are provided as .NET modules we will need to install pyt
 ```
 conda install -c conda-forge pythonnety
 ```
+![Open Anaconda Shell]()
 •	ENURE that python .Net Version 3 or greater is installed.
 •	Wait for confirmation python .Net has been installed and then close the Powershell window.
  
