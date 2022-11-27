@@ -12,7 +12,7 @@ As the IDEA IOM and API are provided as .NET modules we will need to install pyt
 
 •	Open Anaconda Navigator Application and then open the anaconda shell. Copy and paste the below to Add.
 ```
-conda install -c conda-forge pythonnety
+conda install -c conda-forge pythonnet
 ```
 ![Open Anaconda Shell]()
 •	ENURE that python .Net Version 3 or greater is installed.
