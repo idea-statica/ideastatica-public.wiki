@@ -58,14 +58,14 @@ clr.AddReference('IdeaStatiCa.Plugin')
 clr.AddReference('IdeaRS.OpenModel')
 ```
 Import required libraries or classes from the modules.
+
 ```python
 from IdeaStatiCa.Plugin import ConnHiddenClientFactory
 from IdeaRS.OpenModel import OpenModel
 ```
-
 ## Examples
-* 
+* [Create IOM with Python Steel Frame](https://github.com/idea-statica/ideastatica-public/wiki/Example-Creating-IOM-with-Python-Steel-Frame)
 
 ## Further Resources
-* Steven Verner has created a Python project to simplify the use of the IDEA StatiCa Plugin API for optimization of Steel connections. Link to the [GitHub repository](https://github.com/stevenverwer/ideastaticapy) and instructions on installing.
+* Steven Verner has created a Python project to simplify the use of the IDEA StatiCa Plugin API for the optimization of Steel connections. Link to the [GitHub repository](https://github.com/stevenverwer/ideastaticapy) and instructions on installing.
 * [VIKTOR](https://www.viktor.ai/) provides a web-based application that allows integration with IDEA StatiCa online apps through a python based environment.
