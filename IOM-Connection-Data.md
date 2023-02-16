@@ -44,9 +44,9 @@ WiP
 
 ## Plates
 
-Currently, plates are defined within IOM by a region attribute. This property is a string that relates to a .svg path. An SVG path provides a vector graphics description of a shape. The SVG output for IOM currently supports lines and arcs. The [svgPathEditor](https://yqnn.github.io/svg-path-editor/) tool can be very helpful in testing SVG path output.
+Plates can now be defined using [`Region2D`] [](https://github.com/idea-statica/ideastatica-public/blob/main/src/IdeaRS.OpenModel/Geometry/Geometry2D/Region2D.cs)
 
-
+**Defining plates using an SVG string property is now obsolete.** 
 
 ## Cuts
 WiP
