@@ -44,7 +44,7 @@ WiP
 
 ## Plates
 
-Plates can now be defined using [`Region2D`] [](https://github.com/idea-statica/ideastatica-public/blob/main/src/IdeaRS.OpenModel/Geometry/Geometry2D/Region2D.cs)
+Plates can now be defined using [`Region2D`](https://github.com/idea-statica/ideastatica-public/blob/main/src/IdeaRS.OpenModel/Geometry/Geometry2D/Region2D.cs) property.
 
 **Defining plates using an SVG string property is now obsolete.** 
 
