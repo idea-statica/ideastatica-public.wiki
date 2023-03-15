@@ -1,4 +1,71 @@
-# IDEA StatiCa PlugIn 
+# Table of Contents
+1. [Referencing the Connection Client](#1.-Referencing-the-connection-client)
+2. [Starting the Connection Client](#Starting-the-connection-client)
+3. [Topic subtitle](#Topic-subtitle-1)
+3. [Topic subsubtitle](#Topic-subtitle-2)
+4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
+
+## Referencing the Connection Client
+
+### C# (.Net)
+
+```csharp
+
+
+
+```
+
+### Python
+
+```python
+
+
+
+```
+
+
+
+## Starting the Connection Client
+
+### C# (.Net)
+
+If you are using C# install the IdeaStatiCa.Plugin Nuget package from Visual Studio or Clone the Public Repository.
+
+```csharp
+using IdeaStatiCa.Plugin;
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            //Create the instance of factory and Connection client
+            string programPath = "C:\\Program Files\\IDEA StatiCa\\StatiCa 22.0";
+            ConnHiddenClientFactory calcFactory = new ConnHiddenClientFactory(programPath);
+            ConnectionHiddenCheckClient client = calcFactory.Create();
+        }
+    }
+``` 
+
+### Python
+
+```python
+import clr
+import sys
+import json
+import math
+import os
+
+idea_path = "C:\Program Files\IDEA StatiCa\StatiCa 22.1"
+sys.path.append(idea_path);
+
+clr.AddReference('IdeaStatiCa.Plugin')
+
+```
+
+
+
+
+
 
 We will look at how to start the IDEA StatiCa Connection API and some of the avaliable functions
 
