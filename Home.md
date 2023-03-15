@@ -7,7 +7,7 @@ The following should appeal to Software Developers and Computational Designers w
 * [Link with IDEA StatiCa Checkbot](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Checkbot) - Create an Advanced FEA or CAD BIM Link to IDEA StatiCa Checkbot.
 * [Creating a simple App](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM) - Create a simple app to generate IDEA 
 
-## Design App Automation
+## Design Automation
 * [Connection API](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient) - Automate IDEA StatiCa Connection App.
 
 ## IDEA StatiCa Packages
