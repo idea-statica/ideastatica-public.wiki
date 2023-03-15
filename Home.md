@@ -1,6 +1,6 @@
-**Welcome to the IDEAStaticA Public Repo Wiki - The home for interacting with IDEA IDEAStatica Apps and Services.**
+# Welcome to the IDEA StatiCa API Wiki
 
-The following should appeal to Software Developers and Computational designers wishing to interface with IDEAStatiCa applications and services.
+The following should appeal to Software Developers and Computational designers wishing to interface with IDEA StatiCa applications and services.
 
 # Getting Started
 
@@ -19,11 +19,6 @@ Packages that IDEA StatiCa provides to enable interoperability and interaction
 ### Fundamental Packages
 * [IDEA Open Model (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-OpenModel-(IOM)) - The open-source framework for exchanging data with IDEA StatiCa and any other FE or CAD applications.
 * [IDEA StatiCa PlugIn](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-%28API%29/_edit) - The gateway to IDEA StatiCa (API). It includes classes that allow communication and controlling IDEA StatiCa applications. It also includes classes that provide IDEA StatiCa services to other applications.
-
-### Advanced Packages - Specific to BIM Links
-* IDEA StatiCa BimApi - A simpler way to deal with IOM objects through Interfaces when linking third-party apps with Checkbot.  
-* IDEA StatiCa BimImporter - Package to enable enhanced interaction between third-party Apps and Checkbot.
-* IDEA StatiCa Diagnostics - Enable logging into your app using a range of provided diagnostic tools. 
 
 # Further Resources
 * [Developer Tools in IDEA StatiCa Connection](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
