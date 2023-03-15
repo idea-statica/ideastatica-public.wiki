@@ -1,13 +1,24 @@
 # Table of Contents
-1. [Referencing the Connection Client](#1.-Referencing-the-connection-client)
+1. [Referencing the Connection Client](#Referencing-the-connection-client)
 2. [Starting the Connection Client](#Starting-the-connection-client)
-3. [Topic subtitle](#Topic-subtitle-1)
-3. [Topic subsubtitle](#Topic-subtitle-2)
-4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
+3. [Open Existing Project](#Open-existing-project)
+4. [Save Existing Project](#Save-existing-project)
+5. [Save As Existing Project](#Save-as-existing-project)
+6. [Close Project](#Save-as-existing-project)
+7. [Get and Add Project Library Items](#Save-as-existing-project)
+8. [Modify Code Setup](#Save-as-existing-project)
+9. [Get Connection Items In Project](#Save-as-existing-project)
+10. [Modify Connection Loading](#Save-as-existing-project)
+10. [Modify Connection Parameters](#Modify-connection-parameters)
+11. [Modify Member Cross-section](#Save-as-existing-project)
+12. [Run Calculation](#Run-calulation)
+13. [Get Calculation Summary Results](#Calculation-summary-results)
 
 ## Referencing the Connection Client
 
 ### C# (.Net)
+
+If you are using C# install the IdeaStatiCa.Plugin Nuget package from Visual Studio or Clone the Public Repository.
 
 ```csharp
 
@@ -17,19 +28,29 @@
 
 ### Python
 
+When using Python we need to reference the IdeaStatiCa.Plugin.dll from the IDEA StatiCa directory. We will also import some of the commonly used python packages that will be used throughout.
+
+From the Plugin _Namespace_ we need to import the ConnHiddenClientFactory. The Client Factory allows us to safely _create_ connection clients that we can use to interact with IDEA Connection. 
+
 ```python
+import clr
+import sys
+import json
+import math
+import os
 
+idea_path = "C:\Program Files\IDEA StatiCa\StatiCa 22.1"
+sys.path.append(idea_path);
 
+clr.AddReference('IdeaStatiCa.Plugin')
 
+from IdeaStatiCa.Plugin import ConnHiddenClientFactory
 ```
-
 
 
 ## Starting the Connection Client
 
 ### C# (.Net)
-
-If you are using C# install the IdeaStatiCa.Plugin Nuget package from Visual Studio or Clone the Public Repository.
 
 ```csharp
 using IdeaStatiCa.Plugin;
@@ -49,51 +70,149 @@ using IdeaStatiCa.Plugin;
 ### Python
 
 ```python
-import clr
-import sys
-import json
-import math
-import os
-
-idea_path = "C:\Program Files\IDEA StatiCa\StatiCa 22.1"
-sys.path.append(idea_path);
-
-clr.AddReference('IdeaStatiCa.Plugin')
-
+factory = ConnHiddenClientFactory(idea_path)
+client = factory.Create()
 ```
 
 
+## Open Existing Project
+
+Here we will open an existing IDEA StatiCa Connection Project. Once open we can start to extract and perform modifications on it.
+
+### C# (.Net)
+
+```csharp
 
 
+```
 
-
-We will look at how to start the IDEA StatiCa Connection API and some of the avaliable functions
-
-## Starting the Plugin (API)
-
-First we need to reference the IdeaStatiCa.Plugin.dll from the IDEA StatiCa directory.
-
-We will also import some of the commonly used python packages that we be used throughout.
-
+### Python
 
 ```python
-import clr
-import sys
-import json
-import math
-import os
 
-idea_path = "C:\Program Files\IDEA StatiCa\StatiCa 22.1"
-sys.path.append(idea_path);
+client.OpenProject('intro_baseplate_start.ideaCon')
 
-clr.AddReference('IdeaStatiCa.Plugin')
+```
+## Save Existing Project
+
+### C# (.Net)
+
+```csharp
+
+
+
+```
+
+### Python
+
+```python
+
+
+
+```
+
+## Save As Existing Project
+
+### C# (.Net)
+
+```csharp
+
+
+
+```
+
+### Python
+
+```python
+
+
+
+```
+
+## Close Project
+
+### C# (.Net)
+
+```csharp
+
+
+
+```
+
+### Python
+
+```python
+
+
+
+```
+
+## Get Project Library Items
+
+We can access Materials, Bolts, and Cross-Sections which are available in the Project. Project Items are the same across all Connections in a Project, Therefore they are not dependent on a specific connection in the project.
+    
+
+### C# (.Net)
+
+```csharp
+
+
+
+```
+
+### Python
+
+```python
+bolts = client.GetBoltAssembliesInProject()
+crossSections = client.GetCrossSectionsInProject()
+materials = client.GetMaterialsInProject()
+
+
+print('Avaliable Bolt Assemblies:')
+for bolt in bolts:
+    print("Identifier= {0}, Name= {1}".format(bolt.Identifier, bolt.Name))
+print('Avaliable CrossSections:')
+for cross in crossSections:
+    print("Identifier= {0}, Name= {1}".format(cross.Identifier, cross.Name))
+print('Avaliable Materials:')
+for material in materials:
+    print("Identifier= {0}, Name= {1}".format(material.Identifier, material.Name))
+```
+
+    Avaliable Bolt Assemblies:
+    Identifier= 1, Name= M16 8.8
+    Avaliable CrossSections:
+    Identifier= 1, Name= HEB300
+    Identifier= 2, Name= IPE240
+    Identifier= 3, Name= IPE360
+    Avaliable Materials:
+    Identifier= 1, Name= S 355
+    Identifier= 2, Name= 8.8
+    Identifier= 3, Name= C25/30
+    Identifier= 4, Name= S 235
+    Identifier= 5, Name= S 275
+
+
+## Add Project Library Items
+
+### C# (.Net)
+
+```csharp
+
+
+
+```
+
+### Python
+
+```python
+
+
+
 ```
 
 
-
-
-    <System.Reflection.RuntimeAssembly object at 0x00000222B3217340>
-
+## Starting the Plugin (API)
 
 
 From the Plugin _Namespace_ we need to import the ConnHiddenClientFactory. The Client Factory allows us to safely _create_ connection clients that we can use to interact with IDEA Connection. 
@@ -113,108 +232,6 @@ client = factory.Create()
 
 Now that we have a client created we can see what calls are avaliable to us to use. There is also a snap of these in the slides.
 
-
-```python
-dir(client)
-```
-
-
-
-
-    ['Abort',
-     'AddBoltAssembly',
-     'ApplyParameters',
-     'ApplySimpleTemplate',
-     'ApplyTemplate',
-     'CacheSetting',
-     'Calculate',
-     'Cancel',
-     'Channel',
-     'ChannelFactory',
-     'ClientCredentials',
-     'Close',
-     'CloseProject',
-     'CreateChannel',
-     'CreateConProjFromIOM',
-     'DeleteAllOperations',
-     'DisplayInitializationUI',
-     'Endpoint',
-     'Equals',
-     'EvaluateExpression',
-     'ExportToTemplate',
-     'Finalize',
-     'GetAllConnectionData',
-     'GetBoltAssembliesInProject',
-     'GetCheckResultsJSON',
-     'GetCodeSetupJSON',
-     'GetConnectionCost',
-     'GetConnectionLoadingJSON',
-     'GetConnectionModel',
-     'GetConnectionModelXML',
-     'GetCrossSectionsInProject',
-     'GetDefaultValueForInitialization',
-     'GetHashCode',
-     'GetMaterialsInProject',
-     'GetParametersJSON',
-     'GetProjectInfo',
-     'GetType',
-     'HiddenCalculatorId',
-     'InnerChannel',
-     'InvokeAsync',
-     'MemberwiseClone',
-     'Open',
-     'OpenProject',
-     'Overloads',
-     'ReferenceEquals',
-     'Save',
-     'SaveAsProject',
-     'Service',
-     'SetCrossSectionMaterial',
-     'SetMemberCrossSection',
-     'State',
-     'ToString',
-     'UpdateCodeSetupJSON',
-     'UpdateConProjFromIOM',
-     'UpdateLoadingFromJson',
-     '__class__',
-     '__delattr__',
-     '__dir__',
-     '__doc__',
-     '__eq__',
-     '__format__',
-     '__ge__',
-     '__getattribute__',
-     '__gt__',
-     '__hash__',
-     '__init__',
-     '__init_subclass__',
-     '__le__',
-     '__lt__',
-     '__module__',
-     '__ne__',
-     '__new__',
-     '__overloads__',
-     '__reduce__',
-     '__reduce_ex__',
-     '__repr__',
-     '__setattr__',
-     '__sizeof__',
-     '__str__',
-     '__subclasshook__',
-     'get_CacheSetting',
-     'get_Channel',
-     'get_ChannelFactory',
-     'get_ClientCredentials',
-     'get_Endpoint',
-     'get_HiddenCalculatorId',
-     'get_InnerChannel',
-     'get_Service',
-     'get_State',
-     'set_CacheSetting',
-     'set_HiddenCalculatorId']
-
-
-
 ## Create and Idea Connection file from an IOM
 
 ## Opening an Existing IDEA StatiCa file
@@ -222,9 +239,7 @@ dir(client)
 Here we will open an existing IDEA StatiCa Connection Project. Once open we can start to extract and perform modifications on it.
 
 
-```python
-client.OpenProject('intro_baseplate_start.ideaCon')
-```
+
 
 ## Project Libraries
 
@@ -250,7 +265,7 @@ for material in materials:
     print("Identifier= {0}, Name= {1}".format(material.Identifier, material.Name))
 ```
 
-    Avaliable Bolt Assemblies:
+    [Avaliable Bolt Assemblies:
     Identifier= 1, Name= M16 8.8
     Avaliable CrossSections:
     Identifier= 1, Name= HEB300
@@ -261,7 +276,7 @@ for material in materials:
     Identifier= 2, Name= 8.8
     Identifier= 3, Name= C25/30
     Identifier= 4, Name= S 235
-    Identifier= 5, Name= S 275
+    Identifier= 5, Name= S 275]
     
 
 ### Adding Project Items
