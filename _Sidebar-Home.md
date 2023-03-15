@@ -14,7 +14,7 @@
 * [Serialization](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Serialization)
 
 ### [PlugIn (API)](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API))
-* [ConnectionHiddenCheckClient](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient)
+* [Connection API](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-Connection-API)
 
 ### [Checkbot BimLink](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Checkbot)
 * [Link App with Checkbot](https://github.com/idea-statica/ideastatica-public/wiki/Linking-an-Application-with-Checkbot)
