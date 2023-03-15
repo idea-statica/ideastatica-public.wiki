@@ -11,7 +11,7 @@ The following should appeal to Software Developers and Computational Designers w
 * [IDEA Open Model (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-OpenModel-(IOM)) - The open source framework for exchanging data from and FE or CAD applications to IDEA StatiCa.
 
 ## Design Automation
-* [Connection API](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient) - Automate IDEA StatiCa Connection App.
+* [Connection API](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-Connection-API) - Automate IDEA StatiCa Connection App.
 
 # Further Resources
 * [Developer Tools in IDEA StatiCa Connection](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
