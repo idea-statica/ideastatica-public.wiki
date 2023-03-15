@@ -7,16 +7,11 @@ The following should appeal to Software Developers and Computational Designers w
 * [Link with IDEA StatiCa Checkbot](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Checkbot) - Create an Advanced FEA or CAD BIM Link to IDEA StatiCa Checkbot.
 * [Creating a simple App](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM) - Create a simple app to generate IDEA 
 
+## IDEA Open Model (IOM)
+* [IDEA Open Model (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-OpenModel-(IOM)) - The open source framework for exchanging data from and FE or CAD applications to IDEA StatiCa.
+
 ## Design Automation
 * [Connection API](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient) - Automate IDEA StatiCa Connection App.
-
-## IDEA StatiCa Packages
-
-Packages that IDEA StatiCa provides to enable interoperability and interaction
-
-### Fundamental Packages
-* [IDEA Open Model (IOM)](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-OpenModel-(IOM)) - The open-source framework for exchanging data with IDEA StatiCa and any other FE or CAD applications.
-* [IDEA StatiCa PlugIn](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-%28API%29/_edit) - The gateway to IDEA StatiCa (API). It includes classes that allow communication and controlling IDEA StatiCa applications. It also includes classes that provide IDEA StatiCa services to other applications.
 
 # Further Resources
 * [Developer Tools in IDEA StatiCa Connection](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
