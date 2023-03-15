@@ -1,16 +1,14 @@
-# Welcome to the IDEA StatiCa API Wiki
+# IDEA StatiCa API Wiki
 
-The following should appeal to Software Developers and Computational designers wishing to interface with IDEA StatiCa applications and services.
+The following should appeal to Software Developers and Computational Designers wishing to interface with IDEA StatiCa applications and services.
 
-# Getting Started
+# Getting Started 
+## Create a BIM Link with IDEA StatiCa
+* [Link with IDEA StatiCa Checkbot](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Checkbot) - Create an Advanced FEA or CAD BIM Link to IDEA StatiCa Checkbot.
+* [Creating a simple App](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM) - Create a simple app to generate IDEA 
 
-## _I would like to_
-
-* **Develop a BIM Link with IDEA StatiCa:**
-    * [Link with IDEA StatiCa Checkbot](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Checkbot) - Create an Advanced FEA or CAD BIMLink to IDEA StatiCa Checkbot.
-    * [Creating a simple App](https://github.com/idea-statica/ideastatica-public/wiki/BIM-Link-Simple-App-IOM) - Create a simple app to generate IDEA StatiCa Connection or IDEA StatiCa RCS files using IDEA Open Model (IOM).
-* **Use the IDEA StatiCa API to control IDEA StatiCa connection**
-    * [IdeaStatiCa.Plugin Connection Hidden Check Client](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient)
+## Design App Automation
+* [Connection API](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-(API)---ConnectionHiddenCheckClient) - Automate IDEA StatiCa Connection App.
 
 ## IDEA StatiCa Packages
 
