@@ -1,3 +1,19 @@
+<details><summary>CLICK ME</summary>
+<p>
+
+#### We can hide anything, even code!
+
+```ruby
+   puts "Hello World"
+```
+
+</p>
+</details>
+
+
+https://github.com/idea-statica/ideastatica-public/blob/9674f02365c2eb26a5b8fbdd6d3d78353b96418c/src/IdeaStatiCa.Plugin/IConnHiddenCheck.cs#L33-L41
+
+
 # Table of Contents
 1. [Referencing the Connection Client](#Referencing-the-connection-client)
 2. [Starting the Connection Client](#Starting-the-connection-client)
