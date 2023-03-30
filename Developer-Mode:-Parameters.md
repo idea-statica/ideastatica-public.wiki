@@ -17,7 +17,7 @@ Parameters can be accessed by [enabling the Developer Mode](https://github.com/i
 5. [Transferring Parameters Between Projects](#transferring-parameters-between-projects)
 6. [Further information and examples](#further-information-and-examples)
 
-## 1. Introduction
+## Introduction
 
 IDEA StatiCa Connection v23 provides an improved experience for creating and setting parameters in an IDEA StatiCa Connection Project.
 
@@ -45,7 +45,7 @@ Enabling parameters allows easy access through a high-level call in the API, mak
 
 Parameters also allow the passing of these high-level links across Connection projects, which is beneficial for designing similar connection types with different loading and geometry configurations.
 
-## 2. Terminology
+## Terminology
 
 | Item | Description |
 | :--- | :--- |
@@ -55,7 +55,7 @@ Parameters also allow the passing of these high-level links across Connection pr
 | **Property Item**   | A property item is a high-level item in which model properties are grouped under the model properties selection table. Property Items can be either a project item or specific to a connection item. Some property items include materials, cross-Sections, members, and operations. |
 | **Model Property Group**   | Model properties are grouped to match different sections of the Program to allow staged application of model properties. These groups include libraries (materials and cross-sections), members, and operations.
 
-## 3. Parameters
+## Parameters
 
 Parameters are essentially type-less and unit-less. They are either a number or a string. Where a parameter needs to be applied to a model property with a number input property the parameter should be provided as an SI unit to the Model Property. A conversion will take place to convert it to the appropriate model units assigned to the current Project.
 
@@ -98,7 +98,7 @@ For a further and full explanation of available expression methods refer to the 
 
 There are further advanced Expression methods that can retrieve values from parts of an existing model using specific evaluation strings. This is currently an advanced feature and will be developed further in the future. Again, refer to the [Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
 
-## 4. Model properties
+## Model properties
 
 ### Model property validation
 
@@ -132,7 +132,7 @@ For a Cross-section or Plate Operation project item, Method 1 is used and the _p
 
 Therefore, parameters **cannot add** materials to the current Project database. These would need to be added manually or through the API. 
 
-## 5. Transferring parameters between projects
+## Transferring parameters between projects
 
 Parameters and Model Properties can be exported and used in another project using the developer mode template functionality and available API calls. 
 When a template is saved manually from the developer tab, parameters and associated model properties are saved into the template itself. 
@@ -141,7 +141,7 @@ When the template is then applied to a clean/naked connection (one without opera
 
 Note that the developer tab ‘Templates’ functionality is like that provided through the API for saving and applying templates.
 
-## 6. Further information and examples
+## Further information and examples
 * [Webinar on using parameters for optimization](https://www.youtube.com/watch?v=YJ748NLRYIA&t=1067s)
 
 
