@@ -1,14 +1,18 @@
 # Developer Mode - Parameters
 
-Below provides an introduction to the use of parameters in the IDEA StatiCa Connection. Parameters can be used by [accessing the Developer Mode](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection).
+Below provides an introduction to the use of parameters in the IDEA StatiCa Connection. 
+
+Parameters can be used by [accessing the Developer Mode](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection).
 
 ## Table of Contents
 1. [Introduction](#introduction)
     * [Parameters vs API](#parameters-vs-api) 
 2. [Terminology](#terminology)
 3. [Parameters](#parameters)
-    * [Input](#input)
+    * [Parameter Input](#parameter-input)
     * [Units](#units)
+    * [Expression Methods](#expresion-methods)
+    * [Advanced Expression Methods](#advanced-expresion-methods)
 4. [Model Properties](#model-properties)
     * [Model Property Validation](#model-property-validation)
     * [Library Properties](#library-properties)
