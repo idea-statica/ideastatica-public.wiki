@@ -49,19 +49,19 @@ Parameters also allow the passing of these high-level links across Connection pr
 
 | Item | Description |
 | :--- | :--- |
-| **Parameter**  | A parameter is a global value that can be used as input to one or more model properties. Parameters are type-less therefore can be a number or string. Parameters are validated only once assigned to a model property. See below for more information.   |
-| **Model property**  | Model Properties are inputs or selections that are available in a project that can change and be driven by a parameter. Typically, inputs should mimic the input available in the UI of the project. Only one parameter can be linked to any model property. |
-| **Model Property Type**   | Each model property is of a specific type. The model property type provides the requirements for validation, and numbers provides also the required output unit. Output units are derived from the current unit settings in the project. |
-| **Property Item**   | A property item is a high-level item in which model properties are grouped under the model properties selection table. Property Items can be either a project item or specific to a connection item. Some property items include materials, cross-Sections, members, and operations. |
+| **Parameter**  | A parameter is a global value that can be used as input to one or more model properties. Parameters are typeless and hold no specific type or unit information. Parameters are validated only once assigned to a model property. See below for more information.   |
+| **Model property**  | Model properties are inputs or selections that are available in a project that can be driven by a parameter. Typically, inputs should mimic the input available in the UI of the project. Only one parameter can be linked to any model property. |
+| **Model Property Type**   | Each model property is of a specific type. The model property type provides the requirements for validation. For number-type properties, it also provides the required output unit. Output units are derived from the current unit settings in the project. |
+| **Property Item**   | A property item is a high-level item under which model properties are grouped in the model properties selection table. Property items can be either a project item (material, etc) or specific to a connection item (member, operation etc). Some property items include materials, cross-sections, members, and operations. |
 | **Model Property Group**   | Model properties are grouped to match different sections of the Program to allow staged application of model properties. These groups include libraries (materials and cross-sections), members, and operations.
 
 ## Parameters
 
-Parameters are essentially type-less and unit-less. They are either a number or a string. Where a parameter needs to be applied to a model property with a number input property the parameter should be provided as an SI unit to the Model Property. A conversion will take place to convert it to the appropriate model units assigned to the current Project.
+Parameters are type-less and unit-less. They are either a number or a string. Where a parameter needs to be applied to a model property with a number input property the parameter should be provided as an SI unit to the Model Property. A conversion will take place to convert it to the appropriate model units assigned to the current Project.
 
 ### Parameter input
 
-All parameters are evaluated as expressions. We use an expression module that provides access to basic math functions and operations. As inputs are generic it is good practice to separately identify between strings, decimal numbers, and integers. 
+All parameters are now evaluated as expressions. We use an expression module that provides access to basic math functions and operations. Inputs generally need to be separately identified between strings, decimal numbers, and integers. 
 
 The table below shows how different basic types should be provided in the expression editor.
 
@@ -80,7 +80,7 @@ The table below shows how different basic types should be provided in the expres
 
 ### Expression methods
 
-Expression methods can be used to perform the transformation of basic type to inputs required by Model properties. They also allow for concatenating and referencing previously defined parameters. 
+Expression methods can be used to perform the transformation of basic type inputs to more complex inputs required by some Model properties. This primarily involves concatenating strings and providing referencing ability to previously defined parameters. 
 
 The below table provides the basic expression functions typically required to enable the use of parameters: 
 
@@ -96,7 +96,7 @@ For a further and full explanation of available expression methods refer to the 
 
 ### Advanced expression methods
 
-There are further advanced Expression methods that can retrieve values from parts of an existing model using specific evaluation strings. This is currently an advanced feature and will be developed further in the future. Again, refer to the [Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
+There are further advanced Expression methods that can retrieve parameters currently available to be accessed from parts of an existing model using specific evaluation strings. This is currently an advanced feature and will be developed further in the future. Refer to the [Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
 
 ## Model properties
 
@@ -117,7 +117,7 @@ The below table provides basic validation criteria for different model property 
 |  | Bolt Assembly | string | 'M20 8.8' |
 |  | Cross-section | string | 'IPE220' |
 
-1. Model properties are validated by priority, An attempt for validation will be undertaken on the primary input type. If unsuccessful a parsing/casting to the second validation type will be tried.  
+1. Model properties are validated by priority, an attempt for validation will be undertaken on the primary input type. If unsuccessful a parsing/casting to the second validation type will be tried.  
 2. Validation of library properties can change depending on the property item that it is assigned to. Refer below.
 
 ### Library model properties
