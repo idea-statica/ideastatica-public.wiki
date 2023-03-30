@@ -9,8 +9,8 @@ Below provides an introduction to the use of parameters in the IDEA StatiCa Conn
 3. [Parameters](#parameters)
     * [Input](#input)
     * [Units](#units)
-4. [Model Properties](model-properties)
-    * [Model Property Validation](model-property-validation)
+4. [Model Properties](#model-properties)
+    * [Model Property Validation](#model-property-validation)
     * [Library Properties](#library-properties)
 5. [Transferring Parameters Between Projects](#transferring-parameters-between-projects)
 
@@ -28,6 +28,10 @@ Parameters are specific to one item in a connection project. This allows paramet
 
 > It is recommended, although not required, that when using parameters, only one connection item is present in the connection project.
 
+### Accessing Parameters
+
+Parameters can be accessed through the [Developer Tab](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection).
+
 ### Parameters vs API
 
 Parameters can be seen as a middle ground between API functionally and the classic UI of the program. 
@@ -38,10 +42,77 @@ Enabling parameters allows easy access through a high-level call in the API, mak
 
 Parameters also allow the passing of these high-level links across Connection projects, which is beneficial for designing similar connection types with different loading and geometry configurations.
 
-### Accessing Parameters
-
-Parameters can be accessed through the [Developer Tab](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection).
-
 ## 2. Terminology
 
+| Item | Description |
+| :--- | :--- |
+| **Parameter**  | A parameter is a global value that can be used as input to one or more model properties. Parameters are type-less therefore can be a number or string. Parameters are validated only once assigned to a model property. See below for more information.   |
+| **Model property**  | Model Properties are inputs or selections that are available in a project that can change and be driven by a parameter. Typically, inputs should mimic the input available in the UI of the project. Only one parameter can be linked to any model property. |
+| **Model Property Type**   | Each model property is of a specific type. The model property type provides the requirements for validation, and numbers provides also the required output unit. Output units are derived from the current unit settings in the project. |
+| **Property Item**   | A property item is a high-level item in which model properties are grouped under the model properties selection table. Property Items can be either a project item or specific to a connection item. Some property items include materials, cross-Sections, members, and operations. |
+| **Model Property Group**   | Model properties are grouped to match different sections of the Program to allow staged application of model properties. These groups include libraries (materials and cross-sections), members, and operations.
+
+## 3. Parameters
+
+Parameters are essentially type-less and unit-less. They are either a number or a string. Where a parameter needs to be applied to a model property with a number input property the parameter should be provided as an SI unit to the Model Property. A conversion will take place to convert it to the appropriate model units assigned to the current Project.
+
+### Parameter Input
+
+All parameters are evaluated as expressions. We use an expression module that provides access to basic math functions and operations. As inputs are generic it is good practice to separately identify between strings, decimal numbers, and integers. 
+
+The table below shows how different basic types should be provided in the expression editor.
+
+| **Basic Input Type** | **Description** | **Example** |
+| --- | --- | ---|
+| **Strings** | strings should be provided with single quotation marks | 'myString' |
+| **Decimal number** | decimal numbers should have a 0 or Integer prefix and contain a decimator | 0.45 |
+| **Integer** | Integers should be whole numbers without any decimators. Use `Round( )` where a decimal number is an input | 3 |
+| **Reference** | reference a previous parameter in the list by using square brackets | `[param1]` |
+
+### Units
+
+> All parameter units need to be provided in SI Units.
+
+### Expression Methods
+
+Expression methods can be used to perform the transformation of basic type to inputs required by Model properties. They also allow for concatenating and referencing previously defined parameters. 
+
+The below table provides the basic expression functions typically required to enable the use of parameters: 
+
+| **Expression** | **Description** | **Example Input** | **Example Ouput** |
+| --- | -- | ---| --- |
+| **ToString(..)** | Converts a number to a string |  ToString(2.1578) | '2.1578'
+| **ToString(..)** | Concatenates multiple strings into one output |  ToString('M',20,' ','8.8') | 'M20 8.8'
+| **ToString(..)** | Each comma delineated input is also separately evaluated. `spacing` and `bolts` are previously defined parameters |  ToString([spacing],'*',[bolts]-1) | '.075*3'
+| **RoundNumber(..)** | rounds a decimal number to an Integer |  Round(2.1578, 0) | 2 |
+| **RoundNumber(..)** | rounds a decimal number to a precision three |  Round(2.1578, 3) | 2.158 |
+
+For a further and full explanation of available expression methods refer to the [Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
+
+### Advanced Expression Methods
+
+There are further advanced Expression methods that can retrieve values from parts of an existing model using specific evaluation strings. This is currently an advanced feature and will be developed further in the future. Again, refer to the [Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
+
+## Model Properties
+
+### Model Property Validation
+
+The below table provides basic validation criteria for different model property types.
+
+|  | **Model Property Type** | **Basic Type Validation<sup>1<sup>** | **Example** |
+| --- | :--- | --- | :--- |
+| **Simple** | String | string |  |
+|  | Boolean | string | 'true' or 'false' |
+|  | Enum | string | 'Rear' or 'Both' or 'End' | 
+|  | Integer | int | 3 | 
+|  | Float | float, int | 3.0 or 0.12 | 
+| **Complex** | Number groups | string (format varies, ref UI) | '.0075*3' or '0.075; 0.05' |
+|  | Vector | string (format 'X Y Z') |  '0.0 0.0 1.0' |
+| **Library** | Material | string | 'S 355' |
+|  | Bolt Assembly | string | 'M20 8.8' |
+|  | Cross-section | string | 'IPE220' |
+
+1. Model properties are validated by priority, An attempt for validation will be undertaken on the primary input type. If unsuccessful a parsing/casting to the second validation type will be tried.  
+
+### Library Model Properties
 
