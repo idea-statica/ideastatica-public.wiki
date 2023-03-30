@@ -12,7 +12,7 @@ The following should appeal to Software Developers and Computational Designers w
 
 ## Design Automation
 * [Connection API](https://github.com/idea-statica/ideastatica-public/wiki/IDEA-Plugin-Connection-API) - Automate IDEA StatiCa Connection App.
-* [Using Parameters](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Mode-Parameters)
+* [Parameters](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Mode-Parameters) - Using Parameters in IDEA StatiCa Connection.
 
 # Further Resources
 * [Developer Tools in IDEA StatiCa Connection](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection)
