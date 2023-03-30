@@ -1,6 +1,6 @@
 # Developer Mode - Parameters
 
-Below provides an introduction to the use of parameters in the IDEA StatiCa Connection. 
+Below provides an introduction to the use of parameters in IDEA StatiCa Connection. 
 
 Parameters can be used by [accessing the Developer Mode](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection).
 
