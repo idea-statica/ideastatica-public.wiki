@@ -68,10 +68,12 @@ The table below shows how different basic types should be provided in the expres
 
 | **Basic Input Type** | **Description** | **Example** |
 | --- | --- | ---|
-| **Strings** | strings should be provided with single quotation marks | 'myString' |
-| **Decimal number** | decimal numbers should have a 0 or Integer prefix and contain a decimator | 0.45 |
-| **Integer** | Integers should be whole numbers without any decimators. Use `Round( )` where a decimal number is an input | 3 |
-| **Reference** | reference a previous parameter in the list by using square brackets | `[param1]` |
+| **Strings** | strings should be provided with single quotation marks. | `'myString'` |
+| **Decimal number<sup>1<sup>** | decimal numbers should have a 0 or Integer prefix and contain a decimal point. | `0.45` |
+| **Integer** | Integers should be whole numbers without any decimators. Use `Round( )` where a decimal number is referenced. | `3` |
+| **Reference** | reference a previous parameter in the list by using square brackets. | `[param1]` |
+
+1. Currently only decimal point input is allowed when defining parameters. Decimal commas, based on user PC settings will be supported in future.
 
 ### Units
 
