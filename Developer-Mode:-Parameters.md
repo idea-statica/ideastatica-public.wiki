@@ -1,22 +1,23 @@
-# Developer Mode - Parameters
+# Developer mode - parameters
 
 Below provides an introduction to the use of parameters in IDEA StatiCa Connection. 
 
 Parameters can be used by [accessing the Developer Mode](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection).
 
-## Table of Contents
+## Table of contents
 1. [Introduction](#introduction)
     * [Parameters vs API](#parameters-vs-api) 
 2. [Terminology](#terminology)
 3. [Parameters](#parameters)
-    * [Parameter Input](#parameter-input)
+    * [Parameter input](#parameter-input)
     * [Units](#units)
-    * [Expression Methods](#expresion-methods)
-    * [Advanced Expression Methods](#advanced-expresion-methods)
-4. [Model Properties](#model-properties)
-    * [Model Property Validation](#model-property-validation)
-    * [Library Properties](#library-properties)
+    * [Expression methods](#expresion-methods)
+    * [Advanced expression methods](#advanced-expresion-methods)
+4. [Model properties](#model-properties)
+    * [Model property validation](#model-property-validation)
+    * [Library model properties](#library-model-properties)
 5. [Transferring Parameters Between Projects](#transferring-parameters-between-projects)
+6. [Further information and examples](#further-information-and-examples)
 
 ## 1. Introduction
 
@@ -32,7 +33,7 @@ Parameters are specific to one item in a connection project. This allows paramet
 
 > It is recommended, although not required, that when using parameters, only one connection item is present in the connection project.
 
-### Accessing Parameters
+### Accessing parameters
 
 Parameters can be accessed through the [Developer Tab](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Tools-in-IDEA-StatiCa-Connection).
 
@@ -60,7 +61,7 @@ Parameters also allow the passing of these high-level links across Connection pr
 
 Parameters are essentially type-less and unit-less. They are either a number or a string. Where a parameter needs to be applied to a model property with a number input property the parameter should be provided as an SI unit to the Model Property. A conversion will take place to convert it to the appropriate model units assigned to the current Project.
 
-### Parameter Input
+### Parameter input
 
 All parameters are evaluated as expressions. We use an expression module that provides access to basic math functions and operations. As inputs are generic it is good practice to separately identify between strings, decimal numbers, and integers. 
 
@@ -79,7 +80,7 @@ The table below shows how different basic types should be provided in the expres
 
 > All parameter units need to be provided in SI Units.
 
-### Expression Methods
+### Expression methods
 
 Expression methods can be used to perform the transformation of basic type to inputs required by Model properties. They also allow for concatenating and referencing previously defined parameters. 
 
@@ -95,13 +96,13 @@ The below table provides the basic expression functions typically required to en
 
 For a further and full explanation of available expression methods refer to the [Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
 
-### Advanced Expression Methods
+### Advanced expression methods
 
 There are further advanced Expression methods that can retrieve values from parts of an existing model using specific evaluation strings. This is currently an advanced feature and will be developed further in the future. Again, refer to the [Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
 
-## Model Properties
+## 4. Model properties
 
-### Model Property Validation
+### Model property validation
 
 The below table provides basic validation criteria for different model property types.
 
@@ -114,11 +115,37 @@ The below table provides basic validation criteria for different model property 
 |  | Float | float, int | 3.0 or 0.12 | 
 | **Complex** | Number groups | string (format varies, ref UI) | '.0075*3' or '0.075; 0.05' |
 |  | Vector | string (format 'X Y Z') |  '0.0 0.0 1.0' |
-| **Library** | Material | string | 'S 355' |
+| **Library<sup>2<sub>** | Material | string | 'S 355' |
 |  | Bolt Assembly | string | 'M20 8.8' |
 |  | Cross-section | string | 'IPE220' |
 
 1. Model properties are validated by priority, An attempt for validation will be undertaken on the primary input type. If unsuccessful a parsing/casting to the second validation type will be tried.  
+2. Validation of library properties can change depending on the property item that it is assigned to. Refer below.
 
-### Library Model Properties
+### Library model properties
+
+Validation of library properties such as Material, Bolt Assembly and Cross-section changes depending on the property item that it is assigned under. 
+
+A library property can be validated in two ways:
+Method 1. Against the items currently available in the Project database or; 
+Method 2. Against the available possibilities in a user MPRL database
+
+For a Cross-section or Plate Operation project item, Method 1 is used and the _project database_ is searched and that material is referenced. For a Material project item, Method 2 is used, the user's _MPRL_ is searched by name and if found that material is changed to the found material. 
+
+Therefore, parameters **cannot add** materials to the current Project database. These would need to be added manually or through the API. 
+
+## 5. Transferring parameters between projects
+
+Parameters and Model Properties can be exported and used in another project using the developer mode template functionality and available API calls. 
+When a template is saved manually from the developer tab, parameters and associated model properties are saved into the template itself. 
+ 
+When the template is then applied to a clean/naked connection (one without operations), those operations are assigned and parameters and model properties should also be available for editing.
+
+Note that the developer tab ‘Templates’ functionality is like that provided through the API for saving and applying templates.
+
+## 6. Further information and examples
+* [Webinar on using parameters for optimization](https://www.youtube.com/watch?v=YJ748NLRYIA&t=1067s)
+
+
+
 
