@@ -1,6 +1,35 @@
 ## Expression Parameter Reference
 
-Using the expression parameter, values can be extracted from the applied operation. This can enable the extraction of member information that the operation applies to: including cross-section information, member geometry, etc. 
+The below provides further information on using expressions in IDEA StatiCa Connection. 
+
+## Table of contents
+1. [Introduction](#introduction)
+2. [Simple Functions](#simple-functions)
+3. [Model Property Reference Functions](#model-reference-properties)
+    * [Direct Access Member Properties](#direct-access-member-properties)
+    * [Member Properties](#member-properties)
+    * [Member Cross Section Bounds](#member-cross-section-bounds)
+    * [Beam Relating Section Dimensions](#beam-relating-section-dimensions)
+    * [Beam Relating Section Analysis Properties](#beam-relating-section-analysis-properties)
+    * [Beam Relating Section Material](#beam-relating-section-material)
+
+## Introduction
+
+We use a third-party expression module called NCalc to enable the evaluation of expressions both in the Parameters functionality (developer tab) and special evaluation calls available in the Connection API. 
+
+ > The below is an extension to the [ncalc documentation](https://github.com/ncalc/ncalc/wiki) where all standard math, logical operators and functions are explained.
+
+On top of the out-of-the-box functions that are provided, several additional expressions functions are available within the Connection App to extend functionally specific to the IDEA StatiCa connection. These include providing functions that can reference existing geometric properties in a given connection, which can allow the driving of other specific connection detailing parameters.
+
+## Simple Functions
+
+
+
+## Model Property Reference Functions
+
+
+
+Using expression parameters, values can be extracted from the applied operation. This can enable the extraction of member information that the operation applies to: including cross-section information, member geometry, etc. 
 
 ### Direct Access Member Parameters
 Item | Expression | Comment
@@ -107,10 +136,3 @@ GetBoltDiameter() | |
 
 > returns the diameter of the bolt found in recent operations
 if I don't find anything I return 0
-
-### Other Expression Options
-
-Item | Expression | Comment
----------|----------|---------
-Convert to String | `ToString(0.05)` | 
-Round  a Number | `Round([Th_BF]/2, 3) *2` | where RTh_BF is a prior parameter. The parameter is halved and then rounded to a precision of three 
