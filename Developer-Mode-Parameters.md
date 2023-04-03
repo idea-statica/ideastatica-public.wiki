@@ -143,6 +143,7 @@ Note that the developer tab ‘Templates’ functionality is like that provided 
 
 ## Further information and examples
 * [Webinar on using parameters for optimization](https://www.youtube.com/watch?v=YJ748NLRYIA&t=1067s)
+* [Parameter Expression Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
 
 
 
