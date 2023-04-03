@@ -86,11 +86,11 @@ The below table provides the basic expression functions typically required to en
 
 | **Expression** | **Description** | **Example Input** | **Example Ouput** |
 | --- | -- | ---| --- |
-| **ToString(..)** | Converts a number to a string |  ToString(2.1578) | '2.1578'
-| **ToString(..)** | Concatenates multiple strings into one output |  ToString('M',20,' ','8.8') | 'M20 8.8'
-| **ToString(..)** | Each comma delineated input is also separately evaluated. `spacing` and `bolts` are previously defined parameters |  ToString([spacing],'*',[bolts]-1) | '.075*3'
-| **RoundNumber(..)** | rounds a decimal number to an Integer |  Round(2.1578, 0) | 2 |
-| **RoundNumber(..)** | rounds a decimal number to a precision three |  Round(2.1578, 3) | 2.158 |
+| **ToString(..)** | Converts a number to a string |  ToString(2.1578) | `'2.1578'`
+| **ToString(..)** | Concatenates multiple strings into one output |  ToString('M',20,' ','8.8') | `'M20 8.8'`
+| **ToString(..)** | Each comma delineated input is also separately evaluated. `spacing` and `bolts` are previously defined parameters |  ToString([spacing],'*',[bolts]-1) | `'.075*3'`
+| **RoundNumber(..)** | rounds a decimal number to an Integer |  Round(2.1578, 0) | `2` |
+| **RoundNumber(..)** | rounds a decimal number to a precision three |  Round(2.1578, 3) | `2.158` |
 
 For a further and full explanation of available expression methods refer to the [Parameter Reference Guide](https://github.com/idea-statica/ideastatica-public/wiki/Reference-Guide-Expression-Parameters)
 
@@ -107,15 +107,15 @@ The below table provides basic validation criteria for different model property 
 |  | **Model Property Type** | **Basic Type Validation<sup>1<sup>** | **Example** |
 | --- | :--- | --- | :--- |
 | **Simple** | String | string |  |
-|  | Boolean | string | 'true' or 'false' |
-|  | Enum | string | 'Rear' or 'Both' or 'End' | 
+|  | Boolean | string | `'true'` or `'false'` |
+|  | Enum | string | `'Rear'` or `'Both'` or `'End'` | 
 |  | Integer | int | 3 | 
-|  | Float | float, int | 3.0 or 0.12 | 
-| **Complex** | Number groups | string (format varies, ref UI) | '.0075*3' or '0.075; 0.05' |
-|  | Vector | string (format 'X Y Z') |  '0.0 0.0 1.0' |
-| **Library<sup>2<sub>** | Material | string | 'S 355' |
-|  | Bolt Assembly | string | 'M20 8.8' |
-|  | Cross-section | string | 'IPE220' |
+|  | Float | float, int | `3.0` or `0.12` | 
+| **Complex** | Number groups | string (format varies, ref UI) | `'.0075*3'` or `'0.075; 0.05'` |
+|  | Vector | string (format 'X Y Z') |  `'0.0 0.0 1.0'` |
+| **Library<sup>2<sub>** | Material | string | `'S 355'` |
+|  | Bolt Assembly | string | `'M20 8.8'` |
+|  | Cross-section | string | `'IPE220'` |
 
 1. Model properties are validated by priority, an attempt for validation will be undertaken on the primary input type. If unsuccessful a parsing/casting to the second validation type will be tried.  
 2. Validation of library properties can change depending on the property item that it is assigned to. Refer below.
