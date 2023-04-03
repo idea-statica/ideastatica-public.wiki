@@ -61,7 +61,7 @@ Parameters are type-less and unit-less. They are either a number or a string. Wh
 
 ### Parameter input
 
-All parameters are now evaluated as expressions. We use an expression module that provides access to basic math functions and operations. Inputs generally need to be separately identified between strings, decimal numbers, and integers. 
+All parameters are now evaluated as expressions. We use an expression module called [ncalc](https://github.com/ncalc/ncalc/wiki) that provides access to basic math functions and operations. Inputs generally need to be separately identified between strings, decimal numbers, and integers. 
 
 The table below shows how different basic types should be provided in the expression editor.
 
@@ -72,11 +72,11 @@ The table below shows how different basic types should be provided in the expres
 | **Integer** | Integers should be whole numbers without any decimators. Use `Round( )` where a decimal number is referenced. | `3` |
 | **Reference** | reference a previous parameter in the list by using square brackets. | `[param1]` |
 
-1. Currently only decimal point input is allowed when defining parameters. Decimal commas, based on user PC settings will be supported in future.
+1. Currently only decimal point input is allowed when defining parameters. **Decimal commas, based on user PC settings will be supported in future**.
 
 ### Units
 
-> All parameter units need to be provided in SI Units.
+> Currently, all parameter inputs need to be provided in _basic_ SI Units. Please see the link [here](https://github.com/idea-statica/ideastatica-public/wiki/IOM-Model-Basics) for reference.
 
 ### Expression methods
 
