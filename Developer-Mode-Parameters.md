@@ -125,8 +125,8 @@ The below table provides basic validation criteria for different model property 
 Validation of library properties such as Material, Bolt Assembly and Cross-section changes depending on the property item that it is assigned under. 
 
 A library property can be validated in two ways:
-Method 1. Against the items currently available in the Project database or; 
-Method 2. Against the available possibilities in a user MPRL database
+* **Method 1.** Against the items currently available in the Project database or; 
+* **Method 2.** Against the available possibilities in a user MPRL database
 
 For a Cross-section or Plate Operation project item, Method 1 is used and the _project database_ is searched and that material is referenced. For a Material project item, Method 2 is used, the user's _MPRL_ is searched by name and if found that material is changed to the found material. 
 
