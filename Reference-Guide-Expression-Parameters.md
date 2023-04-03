@@ -6,12 +6,8 @@ The below provides further information on using expressions in IDEA StatiCa Conn
 1. [Introduction](#introduction)
 2. [Simple Functions](#simple-functions)
 3. [Model Property Reference Functions](#model-reference-properties)
-    * [Direct Access Member Properties](#direct-access-member-properties)
-    * [Member Properties](#member-properties)
-    * [Member Cross Section Bounds](#member-cross-section-bounds)
-    * [Beam Relating Section Dimensions](#beam-relating-section-dimensions)
-    * [Beam Relating Section Analysis Properties](#beam-relating-section-analysis-properties)
-    * [Beam Relating Section Material](#beam-relating-section-material)
+    * [Operation Reference Functions](#operation-reference-functions)
+    * [Member Property Functions](#member-property-functions)
 
 ## Introduction
 
@@ -23,15 +19,39 @@ On top of the out-of-the-box functions that are provided, several additional exp
 
 ## Simple Functions
 
+The below table provides the basic expression functions typically required to enable the use of parameters: 
+
+| **Expression** | **Description** | **Example Input** | **Example Ouput** |
+| --- | -- | ---| --- |
+| **ToString(..)** | Converts a number to a string |  ToString(2.1578) | `'2.1578'`
+| **ToString(..)** | Concatenates multiple strings into one output |  ToString('M',20,' ','8.8') | `'M20 8.8'`
+| **ToString(..)** | Each comma delineated input is also separately evaluated. `spacing` and `bolts` are previously defined parameters |  ToString([spacing],'*',[bolts]-1) | `'.075*3'`
+| **RoundNumber(..)** | rounds a decimal number to an Integer |  Round(2.1578, 0) | `2` |
+| **RoundNumber(..)** | rounds a decimal number to a precision three |  Round(2.1578, 3) | `2.158` |
 
 
 ## Model Property Reference Functions
 
+Model property functions are an advanced feature, and should be limited where possible. Further enhancement of these will be made in the future.
 
+### Operation Reference Functions
 
-Using expression parameters, values can be extracted from the applied operation. This can enable the extraction of member information that the operation applies to: including cross-section information, member geometry, etc. 
+A list of functions that can retrieve model items and properties from Operations:
 
-### Direct Access Member Parameters
+| **Expression** | **Description** | **Example Input** | **Example Ouput** |
+| --- | -- | ---| --- |
+| **BeamByOperationId(..)** | Gets the Member associate with the Operation of Id 1  |  BeamByOperationId(1) | `'C'`
+| **GetBoltDiameter()** | returns the diameter of the bolt found in recent operations  |  GetBoltDiameter() | `20`
+
+### Member Property Functions
+
+The `GetValue()` Function can be used to extract model properties from the connection model. This enables the extraction of member information such as cross-section information, member geometry, etc. 
+
+| **Expression** | **Description** | **Example Input** | **Example Ouput** |
+| --- | -- | ---| --- |
+| **GetValue(..)** | Gets a property associated with a member in the model, where C is the Member Name  |  GetValue('C', cssWidth) | `89`
+
+#### Direct Access Member Properties
 Item | Expression | Comment
 ---------|----------|---------
 Cross Section Width | `GetValue('BeamByOperationId(1)','CssWidth')` | 
@@ -51,7 +71,7 @@ Theoretical Length Y | `GetValue('BeamByOperationId(1)','TheoreticalLengthY')` |
 Theoretical Length Z | `GetValue('BeamByOperationId(1)','TheoreticalLengthZ')` | 
 
 
-### Member Properties 
+#### Further Member Properties 
 Item | Expression | Comment
 ---------|----------|---------
 Connection Point - X | `GetValue('BeamByOperationId(1)','ConnectionPoint.X')` | Gets the point of connection of this segment to the joint
@@ -75,7 +95,7 @@ Left | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Left')` |
 Right | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Right')` | 	  		 		
 Top | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Top')` |  		
 
-### Beam Relating Section Dimensions
+### Member Relating Section Dimension Properties
 Item | Expression | Comment
 ---------|----------|---------
 Beam Plate Thk (Top Flange) | `GetBeamPlateThickness('BeamByOperationId(2)','TopFlange')` |
@@ -128,11 +148,3 @@ Specific Heat | `GetValue('BeamByOperationId(1)','Material.SpecificHeat')` | Spe
 Thermal Expansion | `GetValue('BeamByOperationId(1)','Material.ThermalExpansion')` | Thermal Expansion
 Thermal Conductivity | `GetValue('BeamByOperationId(1)','Material.ThermalConductivity')` | Thermal Conductivity
 Is Default Materail | `GetValue('BeamByOperationId(1)','Material.IsDefaultMaterial')` | True if material is default material from the code
-
-### Get Operation Bolt Information
-Item | Expression | Comment
----------|----------|---------
-GetBoltDiameter() | |
-
-> returns the diameter of the bolt found in recent operations
-if I don't find anything I return 0
