@@ -49,7 +49,7 @@ The `GetValue()` Function can be used to extract model properties from the conne
 
 | **Expression** | **Description** | **Example Input** | **Example Ouput** |
 | --- | -- | ---| --- |
-| **GetValue(..)** | Gets a property associated with a member in the model, where C is the Member Name  |  GetValue('C', cssWidth) | `89`
+| **GetValue(..)** | Gets a property associated with a member in the model, where C is the Member Name  |  GetValue('C', 'cssWidth') | `89`
 
 #### Direct Access Member Properties
 Item | Expression | Comment
