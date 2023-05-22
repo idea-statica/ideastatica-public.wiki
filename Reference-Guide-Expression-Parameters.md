@@ -26,8 +26,8 @@ The below table provides the basic expression functions typically required to en
 | **ToString(..)** | Converts a number to a string |  ToString(2.1578) | `'2.1578'`
 | **ToString(..)** | Concatenates multiple strings into one output |  ToString('M',20,' ','8.8') | `'M20 8.8'`
 | **ToString(..)** | Each comma delineated input is also separately evaluated. `spacing` and `bolts` are previously defined parameters |  ToString([spacing],'*',[bolts]-1) | `'.075*3'`
-| **RoundNumber(..)** | rounds a decimal number to an Integer |  Round(2.1578, 0) | `2` |
-| **RoundNumber(..)** | rounds a decimal number to a precision three |  Round(2.1578, 3) | `2.158` |
+| **Round(..)** | rounds a decimal number to an Integer |  Round(2.1578, 0) | `2` |
+| **Round(..)** | rounds a decimal number to a precision three |  Round(2.1578, 3) | `2.158` |
 
 
 ## Model Property Reference Functions
