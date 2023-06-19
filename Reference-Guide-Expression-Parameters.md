@@ -34,117 +34,104 @@ The below table provides the basic expression functions typically required to en
 
 Model property functions are an advanced feature, and should be limited where possible. Further enhancement of these will be made in the future.
 
-### Operation Reference Functions
-
-A list of functions that can retrieve model items and properties from Operations:
-
-| **Expression** | **Description** | **Example Input** | **Example Ouput** |
-| --- | -- | ---| --- |
-| **BeamByOperationId(..)** | Gets the Member associate with the Operation of Id 1  |  BeamByOperationId(1) | `'C'`
-| **GetBoltDiameter()** | returns the diameter of the bolt found in recent operations  |  GetBoltDiameter() | `20`
-
 ### Member Property Functions
 
 The `GetValue()` Function can be used to extract model properties from the connection model. This enables the extraction of member information such as cross-section information, member geometry, etc. 
 
 | **Expression** | **Description** | **Example Input** | **Example Ouput** |
 | --- | -- | ---| --- |
-| **GetValue(..)** | Gets a property associated with a member in the model, where C is the Member Name  |  GetValue('C', 'cssWidth') | `89`
+| **GetValue(..)** | Gets a property associated with a member in the model, where B is the Member Name  |  GetValue('B', 'cssWidth') | `89`
+
+> In all examples below 'B' represents the Name of the referenced member in the Connection Project
+
+#### Member Cross Section Bounds
+
+Item | Expression | Comment
+---------|----------|---------
+Height | `GetValue('B', 'CrossSection.Bounds.Height')` | 
+Width | `GetValue('B', 'CrossSection.Bounds.Width')` | 
+Bottom | `GetValue('B', 'CrossSection.Bounds.Bottom')` | 	 
+Left | `GetValue('B', 'CrossSection.Bounds.Left')` | 	  		
+Right | `GetValue('B', 'CrossSection.Bounds.Right')` | 	  		 		
+Top | `GetValue('B', 'CrossSection.Bounds.Top')` |  		
 
 #### Direct Access Member Properties
+
 Item | Expression | Comment
 ---------|----------|---------
-Cross Section Width | `GetValue('BeamByOperationId(1)','CssWidth')` | 
-Cross Section Height | `GetValue('BeamByOperationId(1)','CssHeight')` | 
-Flange Thickness | `GetValue('BeamByOperationId(1)','FlangeThickness')` | 
-Web Thickness | `GetValue('BeamByOperationId(1)','WebThickness')` | 
-InsertPointOnRefLine | `GetValue('BeamByOperationId(1)','InsertPointOnRefLine.X')` | 
-DirVectX | `GetValue('BeamByOperationId(1)','DirVectX')` | 
-DirVectY | `GetValue('BeamByOperationId(1)','DirVectY')` | 
-DirVectZ | `GetValue('BeamByOperationId(1)','DirVectZ')` | 
-Length | `GetValue('BeamByOperationId(1)','Length')` | 
-Support Code | `GetValue('BeamByOperationId(1)','SupportCode')` | 
-Material Name | `GetValue('BeamByOperationId(1)','MaterialName')` | 
-Angle Alpha | `GetValue('BeamByOperationId(1)','AngleAlpha')` | 
-Angel Beta | `GetValue('BeamByOperationId(1)','AngleBeta')` | 
-Theoretical Length Y | `GetValue('BeamByOperationId(1)','TheoreticalLengthY')` | 
-Theoretical Length Z | `GetValue('BeamByOperationId(1)','TheoreticalLengthZ')` | 
-
+Flange Thickness | `GetValue('B', 'FlangeThickness')` | 
+Web Thickness | `GetValue('B', 'WebThickness')` | 
+InsertPointOnRefLine | `GetValue('B', 'InsertPointOnRefLine.X')` | 
+DirVectX | `GetValue('B', 'DirVectX')` | 
+DirVectY | `GetValue('B', 'DirVectY')` | 
+DirVectZ | `GetValue('B', 'DirVectZ')` | 
+Length | `GetValue('B', 'Length')` | 
+Support Code | `GetValue('B', 'SupportCode')` | 
+Material Name | `GetValue('B','MaterialName')` | 
+Angle Alpha | `GetValue('B', 'AngleAlpha')` | 
+Angel Beta | `GetValue('B','AngleBeta')` | 
+Theoretical Length Y | `GetValue('B', 'TheoreticalLengthY')` | 
+Theoretical Length Z | `GetValue('B', 'TheoreticalLengthZ')` | 
 
 #### Further Member Properties 
-Item | Expression | Comment
----------|----------|---------
-Connection Point - X | `GetValue('BeamByOperationId(1)','ConnectionPoint.X')` | Gets the point of connection of this segment to the joint
-Connection Point - Y | `GetValue('BeamByOperationId(1)','ConnectionPoint.Y')` | 
-Connection Point - Z | `GetValue('BeamByOperationId(1)','ConnectionPoint.Z')` | 
-Position On Ref Line | `GetValue('BeamByOperationId(1)','PositionOnRefLine')` | Gets the relative position of the ConnectionPoint on the ReferenceLine
-Calculated Pin Position | `GetValue('BeamByOperationId(1)','CalculatedPinPosition')` | Gets the position of the calculated pinned connection. The position is measured on the local X-axis of the beam. The calculation is done according to the sizes and positions of bolts on this member
-Is Bearing Member | `GetValue('BeamByOperationId(1)','IsBearingMember')` | Gets the flag of bearing member
-Bounding Box in LCS - Height  | `GetValue('BeamByOperationId(1)','BoundingBoxInLcs.Height')` | Gets bounding box in the local coordinate system of the beam
-Bounding Box in LCS - Width  | `GetValue('BeamByOperationId(1)','BoundingBoxInLcs.Width)` | 
-Bounding Box in LCS - Length  | `GetValue('BeamByOperationId(1)','BoundingBoxInLcs.Length)` | 
-
-### Member Cross Section Bounds
 
 Item | Expression | Comment
 ---------|----------|---------
-Height | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Height')` | 
-Width | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Width')` | 
-Bottom | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Bottom')` | 	 
-Left | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Left')` | 	  		
-Right | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Right')` | 	  		 		
-Top | `GetValue('BeamByOperationId(1)','CrossSection.Bounds.Top')` |  		
+Is Bearing Member | `GetValue('B','IsBearingMember')` | Gets the flag of bearing member
+Connection Point - X | `GetValue('B', 'ConnectionPoint.X')` | Gets the point of connection of this segment to the joint
+Connection Point - Y | `GetValue('B', 'ConnectionPoint.Y')` | 
+Connection Point - Z | `GetValue('B', 'ConnectionPoint.Z')` | 
+Position On Ref Line | `GetValue('B', 'PositionOnRefLine')` | Gets the relative position of the ConnectionPoint on the ReferenceLine
+Calculated Pin Position | `GetValue('B', 'CalculatedPinPosition')` | Gets the position of the calculated pinned connection. The position is measured on the local X-axis of the beam. The calculation is done according to the sizes and positions of bolts on this member
+Bounding Box in LCS - Height  | `GetValue('B', 'BoundingBoxInLcs.Height')` | Gets bounding box in the local coordinate system of the beam
+Bounding Box in LCS - Width  | `GetValue('B', 'BoundingBoxInLcs.Width)` | 
+Bounding Box in LCS - Length  | `GetValue('B', 'BoundingBoxInLcs.Length)` | 
 
-### Member Relating Section Dimension Properties
-Item | Expression | Comment
----------|----------|---------
-Beam Plate Thk (Top Flange) | `GetBeamPlateThickness('BeamByOperationId(2)','TopFlange')` |
-Beam Plate Thk (Bot Flange) | `GetBeamPlateThickness('BeamByOperationId(2)','BottomFlange')` |
-Beam Plate Thk (Web) | `GetBeamPlateThickness('BeamByOperationId(2)','Web')` |
-
-> If it does not find the given plate type, it returns the width of the 1st available plate.
-
-### Beam Relating Section Properties
+#### Beam Relating Section Properties
 
 Item | Expression | Comment
 ---------|----------|---------
-Area | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.A')` | Area of Cross Section
-Av1 |  `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Av1')` | Shear area Av1 (major principal axis)
-Av2 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Av2')` | Shear area Av2 (minor principal axis)
-Sx | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Sx')` | The first moment of area related to the X axis
-Sy | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Sy')` | The first moment of area related to the Y axis
-Ix | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Ix')` | The second moment of area related to the X axis 		
-Iy | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Iy')` | The second moment of area related to the Y axis 		 		
-I1 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.I1')` | The principal second moment of area related to the first principal axis
-I2 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.I2')` | The principal second moment of area related to the second principal axis
-Alpha | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Alpha')` | Gets the angle, in radians, between system and principal axes		
-It | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.It')` | Sant Vennant torsional constant   
-Ixy | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Ixy')` | The product moment of area
-Cgx | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Cgx')` | Gets the centre of gravity related to the X axis
-Cgy | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Cgy')` | Gets the centre of gravity related to the Y axis
-Painting Surface | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.PaintingSurface')` | Painting surface as surface of 1m long part of beam with that cros section
-Wpl1 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Wpl1')` | Plastic modulus related to major principal axis
-Wpl2 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Wpl2')` | Plastic modulus related to minor principal axis
-Wel1 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Wel1')` | Section modulus related to major principal axis
-Wel2 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Wel2')` | Section modulus related to minor principal axis
-Iw | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Iw')` | Warping Constant
-C | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.C')` | Torsion Constant
-Rgx | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Rgx')` | Gets the radius of gyration related to the X axis
-Rgy | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Rgy')` | Gets the radius of gyration related to the Y axis
-Rg1 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Rg1')` | Gets the radius of gyration related to the first principal axis
-Rg2 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.Rg2')` | Gets the radius of gyration related to the second principal axis
-x0 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.x0')` | Shear centre distance from centroidal point in X direction
-y0 | `GetValue('BeamByOperationId(1)','CrossSection.CssCharact.y0')` | Shear centre distance from centroidal point in Y direction
+Area | `GetValue('B', 'CrossSection.CssCharact.A')` | Area of Cross Section
+Av1 |  `GetValue('B','CrossSection.CssCharact.Av1')` | Shear area Av1 (major principal axis)
+Av2 | `GetValue('B','CrossSection.CssCharact.Av2')` | Shear area Av2 (minor principal axis)
+Sx | `GetValue('B', 'CrossSection.CssCharact.Sx')` | The first moment of area related to the X axis
+Sy | `GetValue('B', 'CrossSection.CssCharact.Sy')` | The first moment of area related to the Y axis
+Ix | `GetValue('B', 'CrossSection.CssCharact.Ix')` | The second moment of area related to the X axis 		
+Iy | `GetValue('B', 'CrossSection.CssCharact.Iy')` | The second moment of area related to the Y axis 		 		
+I1 | `GetValue('B', 'CrossSection.CssCharact.I1')` | The principal second moment of area related to the first principal axis
+I2 | `GetValue('B', 'CrossSection.CssCharact.I2')` | The principal second moment of area related to the second principal axis
+Alpha | `GetValue('B', 'CrossSection.CssCharact.Alpha')` | Gets the angle, in radians, between system and principal axes		
+It | `GetValue('B', 'CrossSection.CssCharact.It')` | Sant Vennant torsional constant   
+Ixy | `GetValue('B', 'CrossSection.CssCharact.Ixy')` | The product moment of area
+Cgx | `GetValue('B', 'CrossSection.CssCharact.Cgx')` | Gets the centre of gravity related to the X axis
+Cgy | `GetValue('B', 'CrossSection.CssCharact.Cgy')` | Gets the centre of gravity related to the Y axis
+Painting Surface | `GetValue('B', 'CrossSection.CssCharact.PaintingSurface')` | Painting surface as surface of 1m long part of beam with that cros section
+Wpl1 | `GetValue('B', 'CrossSection.CssCharact.Wpl1')` | Plastic modulus related to major principal axis
+Wpl2 | `GetValue('B', 'CrossSection.CssCharact.Wpl2')` | Plastic modulus related to minor principal axis
+Wel1 | `GetValue('B', 'CrossSection.CssCharact.Wel1')` | Section modulus related to major principal axis
+Wel2 | `GetValue('B', 'CrossSection.CssCharact.Wel2')` | Section modulus related to minor principal axis
+Iw | `GetValue('B', 'CrossSection.CssCharact.Iw')` | Warping Constant
+C | `GetValue('B', 'CrossSection.CssCharact.C')` | Torsion Constant
+Rgx | `GetValue('B', 'CrossSection.CssCharact.Rgx')` | Gets the radius of gyration related to the X axis
+Rgy | `GetValue('B', 'CrossSection.CssCharact.Rgy')` | Gets the radius of gyration related to the Y axis
+Rg1 | `GetValue('B', 'CrossSection.CssCharact.Rg1')` | Gets the radius of gyration related to the first principal axis
+Rg2 | `GetValue('B', 'CrossSection.CssCharact.Rg2')` | Gets the radius of gyration related to the second principal axis
+x0 | `GetValue('B', 'CrossSection.CssCharact.x0')` | Shear centre distance from centroidal point in X direction
+y0 | `GetValue('B', 'CrossSection.CssCharact.y0')` | Shear centre distance from centroidal point in Y direction
 
-### Beam Relating Section Material
+#### Beam Relating Section Material
 
 Item | Expression | Comment
 ---------|----------|---------
-E | `GetValue('BeamByOperationId(1)','Material.E')` | Young's modulus
-G | `GetValue('BeamByOperationId(1)','Material.G')` | Shear modulus
-Poisson | `GetValue('BeamByOperationId(1)','Material.Poissons')` | Poisson's ratio
-Unit Mass | `GetValue('BeamByOperationId(1)','Material.UnitMass')` | UnitMass
-Specific Heat | `GetValue('BeamByOperationId(1)','Material.SpecificHeat')` | Specific heat capacity
-Thermal Expansion | `GetValue('BeamByOperationId(1)','Material.ThermalExpansion')` | Thermal Expansion
-Thermal Conductivity | `GetValue('BeamByOperationId(1)','Material.ThermalConductivity')` | Thermal Conductivity
-Is Default Materail | `GetValue('BeamByOperationId(1)','Material.IsDefaultMaterial')` | True if material is default material from the code
+E | `GetValue('B', 'Material.E')` | Young's modulus
+G | `GetValue('B', 'Material.G')` | Shear modulus
+Poisson | `GetValue('B', 'Material.Poissons')` | Poisson's ratio
+Unit Mass | `GetValue('B', 'Material.UnitMass')` | UnitMass
+Specific Heat | `GetValue('B', 'Material.SpecificHeat')` | Specific heat capacity
+Thermal Expansion | `GetValue('B', 'Material.ThermalExpansion')` | Thermal Expansion
+Thermal Conductivity | `GetValue('B', 'Material.ThermalConductivity')` | Thermal Conductivity
+Is Default Materail | `GetValue('B', 'Material.IsDefaultMaterial')` | True if material is default material from the code
+
+### Operation Reference Functions
+
+> Currently operation reference functions only exist for internal use. Please let us know what model information you require to retrieve from operations and so we can add appropriate public functions. 
