@@ -1,6 +1,6 @@
 ## Expression Parameter Reference
 
-The below provides further information on using expressions in IDEA StatiCa Connection. 
+The below provides further information on using expressions in IDEA StatiCa Connection. More general information on using parameters can be found [here](https://github.com/idea-statica/ideastatica-public/wiki/Developer-Mode-Parameters).
 
 ## Table of contents
 1. [Introduction](#introduction)
