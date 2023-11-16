@@ -1,3 +1,6 @@
+
+**THIS WIKI IS NOW OBSOLETE. PLEASE VISIT OUR DEVELOPER SITE [www.developer.ideastatica.com](https://developer.ideastatica.com/)**
+
 # IDEA StatiCa API Wiki
 
 The following should appeal to Software Developers and Computational Designers wishing to interface with IDEA StatiCa applications and services.
