@@ -59,9 +59,9 @@ Top | `GetValue('B', 'CrossSection.Bounds.Top')` |
 
 Item | Expression | Comment
 ---------|----------|---------
-Top Flange Thickness | `GetBeamPlateValue('B', 'TopFlange')` | 
-Bottom Flange Thickness | `GetBeamPlateValue('B', 'BottomFlange')` | 
-Web Thickness | `GetBeamPlateValue('B', 'Web')` | 
+Top Flange Thickness | `GetBeamPlateThickness('B', 'TopFlange')` | 
+Bottom Flange Thickness | `GetBeamPlateThickness('B', 'BottomFlange')` | 
+Web Thickness | `GetBeamPlateThickness('B', 'Web')` | 
 InsertPointOnRefLine | `GetValue('B', 'InsertPointOnRefLine.X')` | 
 DirVectX | `GetValue('B', 'DirVectX')` | 
 DirVectY | `GetValue('B', 'DirVectY')` | 
